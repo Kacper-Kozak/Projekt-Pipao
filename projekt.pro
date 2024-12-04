@@ -13,6 +13,12 @@ SOURCES += \
     mainwindow.cpp
 
 HEADERS += \
+    Bus.h \
+    Car.h \
+    CombustionDrive.h \
+    ElectricDrive.h \
+    Truck.h \
+    Vehicle.h \
     mainwindow.h
 
 FORMS += \
