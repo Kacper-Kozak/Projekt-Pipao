@@ -19,6 +19,7 @@ HEADERS += \
     ElectricDrive.h \
     Truck.h \
     Vehicle.h \
+    VehicleDatabase.h \
     mainwindow.h
 
 FORMS += \
