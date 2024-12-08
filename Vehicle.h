@@ -28,8 +28,6 @@ public:
     int getYear() const { return year; }
     void setYear(int y) { year = y; }
 
-
-
     virtual QString toString() const {
         return QString("Registration: %1, Brand: %2, Model: %3, Year: %4, Type: %5")
             .arg(registrationNumber)

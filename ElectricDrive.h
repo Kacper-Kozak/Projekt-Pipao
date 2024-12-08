@@ -13,7 +13,7 @@ public:
     ElectricDrive(double tankCap, double engPower): batteryCapacity(tankCap), enginePower(engPower){}
 
     QString ToString() const{
-        return " Drive type: Electric  Tank Capacity: " + QString::number(batteryCapacity) + "  Engine Power: " + QString::number(enginePower);
+        return " Drive type: Electric, Tank Capacity: " + QString::number(batteryCapacity) + ", Engine Power: " + QString::number(enginePower);
     }
 };
 
