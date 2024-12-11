@@ -8,6 +8,11 @@ AddVehicle::AddVehicle(QWidget *parent)
     ui->setupUi(this);
 }
 
+int AddVehicle::GetTabIndex() const
+{
+    return ui->tabVehicles->currentIndex();
+}
+
 QString AddVehicle::GetBrand() const
 {
     return ui->txtBrand->text();
@@ -26,6 +31,21 @@ QString AddVehicle::GetYear() const
 QString AddVehicle::GetRegistrationNumber() const
 {
     return ui->txtRegistrationNumber->text();
+}
+
+QString AddVehicle::GetNumberOfDoors() const
+{
+    return ui->txtNumberOfDoors->text();
+}
+
+QString AddVehicle::GetSeatingPlaces() const
+{
+    return ui->txtSeatingPlaces->text();
+}
+
+QString AddVehicle::GetStandingPlaces() const
+{
+    return ui->txtStandingPlaces->text();
 }
 
 AddVehicle::~AddVehicle()

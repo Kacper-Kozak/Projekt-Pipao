@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>320</width>
+    <width>500</width>
     <height>427</height>
    </rect>
   </property>
@@ -18,7 +18,7 @@
     <rect>
      <x>10</x>
      <y>390</y>
-     <width>301</width>
+     <width>481</width>
      <height>32</height>
     </rect>
    </property>
@@ -29,32 +29,109 @@
     <set>QDialogButtonBox::StandardButton::Cancel|QDialogButtonBox::StandardButton::Ok</set>
    </property>
   </widget>
-  <widget class="QLineEdit" name="txtBrand">
-   <property name="geometry">
-    <rect>
-     <x>140</x>
-     <y>40</y>
-     <width>171</width>
-     <height>22</height>
-    </rect>
-   </property>
-  </widget>
-  <widget class="QComboBox" name="comboBox">
-   <property name="geometry">
-    <rect>
-     <x>200</x>
-     <y>10</y>
-     <width>111</width>
-     <height>22</height>
-    </rect>
-   </property>
-  </widget>
-  <widget class="QLabel" name="label">
+  <widget class="QTabWidget" name="tabVehicles">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>40</y>
-     <width>121</width>
+     <y>160</y>
+     <width>481</width>
+     <height>191</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>1</number>
+   </property>
+   <widget class="QWidget" name="tab">
+    <attribute name="title">
+     <string>Car</string>
+    </attribute>
+    <widget class="QLabel" name="lblNumberOfDoors">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Number Of Doors:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtNumberOfDoors">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>10</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_3">
+    <attribute name="title">
+     <string>Bus</string>
+    </attribute>
+    <widget class="QLabel" name="lblStandingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Standing Places:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtSeatingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>10</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtStandingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>40</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lblSeatingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Seating Places:</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_2">
+    <attribute name="title">
+     <string>Tram</string>
+    </attribute>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="lblBrand">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>131</width>
      <height>21</height>
     </rect>
    </property>
@@ -62,34 +139,24 @@
     <string>Brand:</string>
    </property>
   </widget>
-  <widget class="QLineEdit" name="txtModel">
-   <property name="geometry">
-    <rect>
-     <x>140</x>
-     <y>70</y>
-     <width>171</width>
-     <height>22</height>
-    </rect>
-   </property>
-  </widget>
-  <widget class="QLabel" name="label_2">
+  <widget class="QLabel" name="lblRegistrationNumber">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>70</y>
-     <width>121</width>
+     <y>100</y>
+     <width>131</width>
      <height>21</height>
     </rect>
    </property>
    <property name="text">
-    <string>Model:</string>
+    <string>Registration Number:</string>
    </property>
   </widget>
-  <widget class="QLineEdit" name="txtYear">
+  <widget class="QLineEdit" name="txtModel">
    <property name="geometry">
     <rect>
-     <x>140</x>
-     <y>100</y>
+     <x>150</x>
+     <y>40</y>
      <width>171</width>
      <height>22</height>
     </rect>
@@ -98,19 +165,39 @@
   <widget class="QLineEdit" name="txtRegistrationNumber">
    <property name="geometry">
     <rect>
-     <x>140</x>
-     <y>130</y>
+     <x>150</x>
+     <y>100</y>
      <width>171</width>
      <height>22</height>
     </rect>
    </property>
   </widget>
-  <widget class="QLabel" name="label_3">
+  <widget class="QLineEdit" name="txtYear">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>70</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtBrand">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>10</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblYear">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>100</y>
-     <width>121</width>
+     <y>70</y>
+     <width>131</width>
      <height>21</height>
     </rect>
    </property>
@@ -118,17 +205,17 @@
     <string>Year:</string>
    </property>
   </widget>
-  <widget class="QLabel" name="label_4">
+  <widget class="QLabel" name="lblModel">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>130</y>
-     <width>121</width>
+     <y>40</y>
+     <width>131</width>
      <height>21</height>
     </rect>
    </property>
    <property name="text">
-    <string>Registration Number:</string>
+    <string>Model:</string>
    </property>
   </widget>
  </widget>

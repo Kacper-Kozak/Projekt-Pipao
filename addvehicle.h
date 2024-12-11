@@ -15,10 +15,17 @@ public:
     explicit AddVehicle(QWidget *parent = nullptr);
     ~AddVehicle();
 
+    int GetTabIndex() const;
+
     QString GetBrand() const;
     QString GetModel() const;
     QString GetYear() const;
     QString GetRegistrationNumber() const;
+
+    QString GetNumberOfDoors() const;
+
+    QString GetSeatingPlaces() const;
+    QString GetStandingPlaces() const;
 
 private:
     Ui::AddVehicle *ui;
