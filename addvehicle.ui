@@ -41,7 +41,7 @@
    <property name="currentIndex">
     <number>1</number>
    </property>
-   <widget class="QWidget" name="tab">
+   <widget class="QWidget" name="Car">
     <attribute name="title">
      <string>Car</string>
     </attribute>
@@ -69,7 +69,35 @@
      </property>
     </widget>
    </widget>
-   <widget class="QWidget" name="tab_3">
+   <widget class="QWidget" name="Truck">
+    <attribute name="title">
+     <string>Truck</string>
+    </attribute>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cargo Capacity:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtCargoCapacity">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>10</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="Bus">
     <attribute name="title">
      <string>Bus</string>
     </attribute>
@@ -120,7 +148,7 @@
      </property>
     </widget>
    </widget>
-   <widget class="QWidget" name="tab_2">
+   <widget class="QWidget" name="Tram">
     <attribute name="title">
      <string>Tram</string>
     </attribute>

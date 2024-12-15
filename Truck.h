@@ -10,10 +10,10 @@ private:
 public:
 
     Truck(const QString& regNum, const QString& brand, const QString& model, int year, int capacity)
-        : Vehicle(regNum, brand, model, year, "Bus"), cargoCapacity(capacity) {}
+        : Vehicle(regNum, brand, model, year, "Truck"), cargoCapacity(capacity) {}
 
-    int getPassengerCapacity(){return cargoCapacity;}
-    void setPassengerCapacity(int c){cargoCapacity = c;}
+    int getCargoCapacity(){return cargoCapacity;}
+    void setCargoCapacity(int c){cargoCapacity = c;}
 
     QString toString() const override   {
         return "Truck| cargo capacity: " + QString::number(cargoCapacity) + ", " + Vehicle::toString();

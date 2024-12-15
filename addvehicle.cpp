@@ -38,6 +38,11 @@ QString AddVehicle::GetNumberOfDoors() const
     return ui->txtNumberOfDoors->text();
 }
 
+QString AddVehicle::GetCargoCapacity() const
+{
+    return ui->txtCargoCapacity->text();
+}
+
 QString AddVehicle::GetSeatingPlaces() const
 {
     return ui->txtSeatingPlaces->text();

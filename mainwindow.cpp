@@ -1,6 +1,7 @@
 #include "mainwindow.h"
 #include "Car.h"
 #include "Bus.h"
+#include "Truck.h"
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
 
@@ -43,7 +44,27 @@ void MainWindow::on_btnAddVehicle_clicked()
     }
     if(result && index == 1)
     {
-        Bus bus = Bus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetSeatingPlaces().toInt());
+        Truck truck = Truck(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetCargoCapacity().toInt());
+
+        int rows = ui->tblTrucks->rowCount();
+        ui->tblTrucks->setRowCount(rows + 1);
+
+        QTableWidgetItem *vehicleItem [] = {
+            new QTableWidgetItem(QString(truck.getBrand())),
+            new QTableWidgetItem(QString(truck.getModel())),
+            new QTableWidgetItem(QString::number(truck.getYear())),
+            new QTableWidgetItem(QString(truck.getRegistrationNumber())),
+            new QTableWidgetItem(QString::number(truck.getCargoCapacity())),
+        };
+
+        for(int columns = 0; columns <= 4; columns += 1)
+        {
+            ui->tblTrucks->setItem(rows,columns,vehicleItem[columns]);
+        }
+    }
+    if(result && index == 2)
+    {
+        Bus bus = Bus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt());
 
         int rows = ui->tblBuses->rowCount();
         ui->tblBuses->setRowCount(rows + 1);

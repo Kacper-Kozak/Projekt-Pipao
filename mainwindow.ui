@@ -39,7 +39,7 @@
     <property name="currentIndex">
      <number>1</number>
     </property>
-    <widget class="QWidget" name="tab">
+    <widget class="QWidget" name="Cars">
      <attribute name="title">
       <string>Cars</string>
      </attribute>
@@ -79,7 +79,47 @@
       </column>
      </widget>
     </widget>
-    <widget class="QWidget" name="tab_2">
+    <widget class="QWidget" name="Trucks">
+     <attribute name="title">
+      <string>Trucks</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblTrucks">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Cargo Capacity</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Buses">
      <attribute name="title">
       <string>Buses</string>
      </attribute>
@@ -124,11 +164,11 @@
       </column>
      </widget>
     </widget>
-    <widget class="QWidget" name="tab_3">
+    <widget class="QWidget" name="Trams">
      <attribute name="title">
       <string>Trams</string>
      </attribute>
-     <widget class="QTableWidget" name="tableWidget_2">
+     <widget class="QTableWidget" name="tblTrams">
       <property name="geometry">
        <rect>
         <x>10</x>

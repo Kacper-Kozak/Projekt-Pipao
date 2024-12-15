@@ -24,6 +24,8 @@ public:
 
     QString GetNumberOfDoors() const;
 
+    QString GetCargoCapacity() const;
+
     QString GetSeatingPlaces() const;
     QString GetStandingPlaces() const;
 
