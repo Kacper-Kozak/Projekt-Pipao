@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>500</width>
-    <height>427</height>
+    <height>648</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -17,7 +17,7 @@
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>390</y>
+     <y>610</y>
      <width>481</width>
      <height>32</height>
     </rect>
@@ -35,11 +35,11 @@
      <x>10</x>
      <y>160</y>
      <width>481</width>
-     <height>191</height>
+     <height>451</height>
     </rect>
    </property>
    <property name="currentIndex">
-    <number>1</number>
+    <number>2</number>
    </property>
    <widget class="QWidget" name="Car">
     <attribute name="title">
@@ -97,10 +97,109 @@
      </property>
     </widget>
    </widget>
-   <widget class="QWidget" name="Bus">
+   <widget class="QWidget" name="PublicTransportVehicles">
     <attribute name="title">
-     <string>Bus</string>
+     <string>Public Transport Vehicles</string>
     </attribute>
+    <widget class="QTabWidget" name="tabPublicTransportVehicles">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>160</y>
+       <width>461</width>
+       <height>251</height>
+      </rect>
+     </property>
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="Bus">
+      <attribute name="title">
+       <string>Bus</string>
+      </attribute>
+      <widget class="QRadioButton" name="rbnIsLowFloorTrue">
+       <property name="geometry">
+        <rect>
+         <x>150</x>
+         <y>10</y>
+         <width>81</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="mouseTracking">
+        <bool>true</bool>
+       </property>
+       <property name="text">
+        <string>True</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QLabel" name="lblIsLowFloor">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>131</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Is Low Floor:</string>
+       </property>
+      </widget>
+      <widget class="QRadioButton" name="rbnIsLowFloorFalse">
+       <property name="geometry">
+        <rect>
+         <x>240</x>
+         <y>10</y>
+         <width>81</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="mouseTracking">
+        <bool>true</bool>
+       </property>
+       <property name="text">
+        <string>False</string>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QWidget" name="Trolleybus">
+      <attribute name="title">
+       <string>Trolleybus</string>
+      </attribute>
+     </widget>
+     <widget class="QWidget" name="Tram">
+      <attribute name="title">
+       <string>Tram</string>
+      </attribute>
+     </widget>
+     <widget class="QWidget" name="Metro">
+      <attribute name="title">
+       <string>Metro</string>
+      </attribute>
+     </widget>
+     <widget class="QWidget" name="Train">
+      <attribute name="title">
+       <string>Train</string>
+      </attribute>
+     </widget>
+     <widget class="QWidget" name="Monorail">
+      <attribute name="title">
+       <string>Monorail</string>
+      </attribute>
+     </widget>
+     <widget class="QWidget" name="Plane">
+      <attribute name="title">
+       <string>Plane</string>
+      </attribute>
+     </widget>
+    </widget>
     <widget class="QLabel" name="lblStandingPlaces">
      <property name="geometry">
       <rect>
@@ -147,11 +246,106 @@
       <string>Seating Places:</string>
      </property>
     </widget>
-   </widget>
-   <widget class="QWidget" name="Tram">
-    <attribute name="title">
-     <string>Tram</string>
-    </attribute>
+    <widget class="QLabel" name="lblSideNumber">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>70</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Side Number:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtSideNumber">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>70</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lblModernizationYear">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Modernization Year:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txtModernizationYear">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>130</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="lblIsModernized">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>131</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Is Modernized:</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rbnIsModernizedTrue">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>100</y>
+       <width>81</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="mouseTracking">
+      <bool>true</bool>
+     </property>
+     <property name="text">
+      <string>True</string>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rbnIsModernizedFalse">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>100</y>
+       <width>81</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="mouseTracking">
+      <bool>true</bool>
+     </property>
+     <property name="text">
+      <string>False</string>
+     </property>
+     <property name="checked">
+      <bool>true</bool>
+     </property>
+    </widget>
    </widget>
   </widget>
   <widget class="QLabel" name="lblBrand">

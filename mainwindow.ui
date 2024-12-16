@@ -37,7 +37,7 @@
      </rect>
     </property>
     <property name="currentIndex">
-     <number>1</number>
+     <number>2</number>
     </property>
     <widget class="QWidget" name="Cars">
      <attribute name="title">
@@ -162,6 +162,26 @@
         <string>Standing Places</string>
        </property>
       </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
      </widget>
     </widget>
     <widget class="QWidget" name="Trams">
@@ -173,7 +193,7 @@
        <rect>
         <x>10</x>
         <y>10</y>
-        <width>751</width>
+        <width>761</width>
         <height>451</height>
        </rect>
       </property>

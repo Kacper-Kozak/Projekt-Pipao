@@ -21,8 +21,9 @@ void MainWindow::on_btnAddVehicle_clicked()
 {
     AddVehicle *addvehiclewindow = new AddVehicle(nullptr);
     int result = addvehiclewindow->exec();
-    int index = addvehiclewindow->GetTabIndex();
-    if(result && index == 0)
+    int mainIndex = addvehiclewindow->GetVehicleTabIndex();
+    int publicTransportIndex = addvehiclewindow->GetPublicTransportVehicleTabIndex();
+    if(result && mainIndex == 0)
     {
         Car car = Car(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetNumberOfDoors().toInt());
 
@@ -42,7 +43,7 @@ void MainWindow::on_btnAddVehicle_clicked()
             ui->tblCars->setItem(rows,columns,vehicleItem[columns]);
         }
     }
-    if(result && index == 1)
+    if(result && mainIndex == 1)
     {
         Truck truck = Truck(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetCargoCapacity().toInt());
 
@@ -62,9 +63,9 @@ void MainWindow::on_btnAddVehicle_clicked()
             ui->tblTrucks->setItem(rows,columns,vehicleItem[columns]);
         }
     }
-    if(result && index == 2)
+    if(result && mainIndex == 2 && publicTransportIndex == 0)
     {
-        Bus bus = Bus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt());
+        Bus bus = Bus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloor());
 
         int rows = ui->tblBuses->rowCount();
         ui->tblBuses->setRowCount(rows + 1);
@@ -76,9 +77,13 @@ void MainWindow::on_btnAddVehicle_clicked()
             new QTableWidgetItem(QString(bus.getRegistrationNumber())),
             new QTableWidgetItem(QString::number(bus.getSeatingPlaces())),
             new QTableWidgetItem(QString::number(bus.getStandingPlaces())),
+            new QTableWidgetItem(QString::number(bus.getSideNumber())),
+            new QTableWidgetItem(QString(bus.getIsModernized())),
+            new QTableWidgetItem(QString::number(bus.getModernizationYear())),
+            new QTableWidgetItem(QString(bus.GetIsLowFloor())),
         };
 
-        for(int columns = 0; columns <= 5; columns += 1)
+        for(int columns = 0; columns <= 9; columns += 1)
         {
             ui->tblBuses->setItem(rows,columns,vehicleItem[columns]);
         }

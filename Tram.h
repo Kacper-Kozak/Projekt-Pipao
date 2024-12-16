@@ -12,7 +12,7 @@ private:
     int modernizationYear;
 public:
     Tram(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces, int sideNumber, int gauge, int percentageOfLowFloor, int modernizationYear)
-        : Vehicle(regNum, brand, model, year, "Tram"), seatingPlaces(seatingPlaces), standingPlaces(standingPlaces), sideNumber(sideNumber), gauge(gauge), percentageOfLowFloor(percentageOfLowFloor), modernizationYear(modernizationYear){}
+        : Vehicle(regNum, brand, model, year), seatingPlaces(seatingPlaces), standingPlaces(standingPlaces), sideNumber(sideNumber), gauge(gauge), percentageOfLowFloor(percentageOfLowFloor), modernizationYear(modernizationYear){}
 
     int getSeatingPlaces(){return seatingPlaces;}
     void setSeatingPlaces(int se){seatingPlaces = se;}

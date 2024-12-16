@@ -8,9 +8,14 @@ AddVehicle::AddVehicle(QWidget *parent)
     ui->setupUi(this);
 }
 
-int AddVehicle::GetTabIndex() const
+int AddVehicle::GetVehicleTabIndex() const
 {
     return ui->tabVehicles->currentIndex();
+}
+
+int AddVehicle::GetPublicTransportVehicleTabIndex() const
+{
+    return ui->tabPublicTransportVehicles->currentIndex();
 }
 
 QString AddVehicle::GetBrand() const
@@ -51,6 +56,59 @@ QString AddVehicle::GetSeatingPlaces() const
 QString AddVehicle::GetStandingPlaces() const
 {
     return ui->txtStandingPlaces->text();
+}
+
+QString AddVehicle::GetSideNumber() const
+{
+    return ui->txtSideNumber->text();
+}
+
+QString AddVehicle::GetIsModernized() const
+{
+    if(ui->rbnIsModernizedTrue->isChecked())
+    {
+        return ui->rbnIsModernizedTrue->text();
+    }
+
+    if(ui->rbnIsModernizedFalse->isChecked())
+    {
+        return ui->rbnIsModernizedFalse->text();
+    }
+}
+
+QString AddVehicle::GetModernizationYear() const
+{
+    return ui->txtModernizationYear->text();
+}
+
+QString AddVehicle::GetIsLowFloor() const
+{
+    if(ui->rbnIsModernizedTrue->isChecked())
+    {
+        return ui->rbnIsLowFloorTrue->text();
+    }
+
+    if(ui->rbnIsModernizedFalse->isChecked())
+    {
+        return ui->rbnIsLowFloorFalse->text();
+    }
+}
+
+void AddVehicle::on_rbnIsModernizedTrue_toggled(bool checked)
+{
+    if(checked)
+    {
+        ui->txtModernizationYear->setReadOnly(false);
+    }
+}
+
+void AddVehicle::on_rbnIsModernizedFalse_toggled(bool checked)
+{
+    if(checked)
+    {
+        ui->txtModernizationYear->setReadOnly(true);
+        ui->txtModernizationYear->clear();
+    }
 }
 
 AddVehicle::~AddVehicle()

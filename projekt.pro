@@ -18,6 +18,7 @@ HEADERS += \
     Car.h \
     CombustionDrive.h \
     ElectricDrive.h \
+    PublicTransportVehicle.h \
     Tram.h \
     Truck.h \
     Vehicle.h \

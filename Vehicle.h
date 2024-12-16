@@ -13,7 +13,7 @@ private:
 public:
     Vehicle();
 
-    Vehicle(const QString& regNum, const QString& brand, const QString& model, int year, const QString& type)
+    Vehicle(const QString& regNum, const QString& brand, const QString& model, int year)
         : registrationNumber(regNum), brand(brand), model(model), year(year) {}
 
     QString getRegistrationNumber() const { return registrationNumber; }

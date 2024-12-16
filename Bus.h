@@ -1,29 +1,18 @@
 #pragma once
 #ifndef BUS_H
 #define BUS_H
+#include "PublicTransportVehicle.h"
 
-#include "Vehicle.h"
-
-
-class Bus: public Vehicle {
+class Bus: public PublicTransportVehicle {
 
 private:
-    int seatingPlaces;
-    int standingPlaces;
+    QString isLowFloor;
 public:
+    QString GetIsLowFloor(){return isLowFloor;}
+    void SetIsLowFloor(QString lf){isLowFloor = lf;}
 
-    Bus(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces)
-        : Vehicle(regNum, brand, model, year, "Bus"), seatingPlaces(seatingPlaces), standingPlaces(standingPlaces) {}
-
-    int getSeatingPlaces(){return seatingPlaces;}
-    void setSeatingPlaces(int se){seatingPlaces = se;}
-
-    int getStandingPlaces(){return standingPlaces;}
-    void setStandingPlaces(int st){standingPlaces = st;}
-
-    QString toString() const override   {
-        return "Bus: " + QString::number(seatingPlaces) + " " + QString::number(standingPlaces) + " " + Vehicle::toString();
-    }
+    Bus(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces, int sideNumber, QString isModernized, int modernizationYear, QString isLowFloor)
+        : PublicTransportVehicle(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear), isLowFloor(isLowFloor) {}
 };
 
 #endif // BUS_H
