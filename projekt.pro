@@ -20,6 +20,7 @@ HEADERS += \
     ElectricDrive.h \
     PublicTransportVehicle.h \
     Tram.h \
+    Trolleybus.h \
     Truck.h \
     Vehicle.h \
     VehicleDatabase.h \

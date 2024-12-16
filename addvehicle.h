@@ -15,28 +15,38 @@ public:
     explicit AddVehicle(QWidget *parent = nullptr);
     ~AddVehicle();
 
+    //Tab index managament
     int GetVehicleTabIndex() const;
     int GetPublicTransportVehicleTabIndex() const;
 
+    //Vehicle
     QString GetBrand() const;
     QString GetModel() const;
     QString GetYear() const;
     QString GetRegistrationNumber() const;
 
+    //Car
     QString GetNumberOfDoors() const;
 
+    //Truck
     QString GetCargoCapacity() const;
 
+    //Public transport vehicles
     QString GetSeatingPlaces() const;
     QString GetStandingPlaces() const;
     QString GetSideNumber() const;
     QString GetIsModernized() const;
     QString GetModernizationYear() const;
+
+    //Bus
     QString GetIsLowFloor() const;
+
+    //Bus
+    QString GetIsLowFloorT() const;
+    QString GetPowerSupply() const;
 
 private slots:
     void on_rbnIsModernizedTrue_toggled(bool checked);
-
     void on_rbnIsModernizedFalse_toggled(bool checked);
 
 private:

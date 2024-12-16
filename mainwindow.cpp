@@ -1,7 +1,8 @@
 #include "mainwindow.h"
 #include "Car.h"
-#include "Bus.h"
 #include "Truck.h"
+#include "Bus.h"
+#include "Trolleybus.h"
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
 
@@ -86,6 +87,32 @@ void MainWindow::on_btnAddVehicle_clicked()
         for(int columns = 0; columns <= 9; columns += 1)
         {
             ui->tblBuses->setItem(rows,columns,vehicleItem[columns]);
+        }
+    }
+    if(result && mainIndex == 2 && publicTransportIndex == 1)
+    {
+        Trolleybus trolleybus = Trolleybus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloorT(), addvehiclewindow->GetPowerSupply());
+
+        int rows = ui->tblTrolleybuses->rowCount();
+        ui->tblTrolleybuses->setRowCount(rows + 1);
+
+        QTableWidgetItem *vehicleItem [] = {
+            new QTableWidgetItem(QString(trolleybus.getBrand())),
+            new QTableWidgetItem(QString(trolleybus.getModel())),
+            new QTableWidgetItem(QString::number(trolleybus.getYear())),
+            new QTableWidgetItem(QString(trolleybus.getRegistrationNumber())),
+            new QTableWidgetItem(QString::number(trolleybus.getSeatingPlaces())),
+            new QTableWidgetItem(QString::number(trolleybus.getStandingPlaces())),
+            new QTableWidgetItem(QString::number(trolleybus.getSideNumber())),
+            new QTableWidgetItem(QString(trolleybus.getIsModernized())),
+            new QTableWidgetItem(QString::number(trolleybus.getModernizationYear())),
+            new QTableWidgetItem(QString(trolleybus.GetIsLowFloor())),
+            new QTableWidgetItem(QString(trolleybus.GetPowerSupply())),
+        };
+
+        for(int columns = 0; columns <= 10; columns += 1)
+        {
+            ui->tblTrolleybuses->setItem(rows,columns,vehicleItem[columns]);
         }
     }
     delete addvehiclewindow;

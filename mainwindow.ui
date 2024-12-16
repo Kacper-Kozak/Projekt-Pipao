@@ -37,7 +37,7 @@
      </rect>
     </property>
     <property name="currentIndex">
-     <number>2</number>
+     <number>4</number>
     </property>
     <widget class="QWidget" name="Cars">
      <attribute name="title">
@@ -180,6 +180,76 @@
       <column>
        <property name="text">
         <string>Is Low Floor</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Trolleybuses">
+     <attribute name="title">
+      <string>Trolleybuses</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblTrolleybuses">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Seating Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Standing Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Power Supply</string>
        </property>
       </column>
      </widget>

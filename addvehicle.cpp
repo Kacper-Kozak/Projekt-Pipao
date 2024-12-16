@@ -83,14 +83,40 @@ QString AddVehicle::GetModernizationYear() const
 
 QString AddVehicle::GetIsLowFloor() const
 {
-    if(ui->rbnIsModernizedTrue->isChecked())
+    if(ui->rbnIsLowFloorTrue->isChecked())
     {
         return ui->rbnIsLowFloorTrue->text();
     }
 
-    if(ui->rbnIsModernizedFalse->isChecked())
+    if(ui->rbnIsLowFloorFalse->isChecked())
     {
         return ui->rbnIsLowFloorFalse->text();
+    }
+}
+
+QString AddVehicle::GetIsLowFloorT() const
+{
+    if(ui->rbnIsLowFloorTrueT->isChecked())
+    {
+        return ui->rbnIsLowFloorTrueT->text();
+    }
+
+    if(ui->rbnIsLowFloorFalseT->isChecked())
+    {
+        return ui->rbnIsLowFloorFalseT->text();
+    }
+}
+
+QString AddVehicle::GetPowerSupply() const
+{
+    if(ui->rbnIsPowerSupplyAC->isChecked())
+    {
+        return ui->rbnIsPowerSupplyAC->text();
+    }
+
+    if(ui->rbnIsPowerSupplyDC->isChecked())
+    {
+        return ui->rbnIsPowerSupplyDC->text();
     }
 }
 
