@@ -120,6 +120,37 @@ QString AddVehicle::GetPowerSupply() const
     }
 }
 
+QString AddVehicle::GetGauge() const
+{
+    return ui->txtGauge->text();
+}
+
+QString AddVehicle::GetIsLowFloorTr() const
+{
+    if(ui->rbnIsLowFloorTrueTr->isChecked())
+    {
+        return ui->rbnIsLowFloorTrueTr->text();
+    }
+
+    if(ui->rbnIsLowFloorFalseTr->isChecked())
+    {
+        return ui->rbnIsLowFloorFalseTr->text();
+    }
+}
+
+QString AddVehicle::GetPowerSupplyTr() const
+{
+    if(ui->rbnIsPowerSupplyACTr->isChecked())
+    {
+        return ui->rbnIsPowerSupplyACTr->text();
+    }
+
+    if(ui->rbnIsPowerSupplyDCTr->isChecked())
+    {
+        return ui->rbnIsPowerSupplyDCTr->text();
+    }
+}
+
 void AddVehicle::on_rbnIsModernizedTrue_toggled(bool checked)
 {
     if(checked)

@@ -41,9 +41,14 @@ public:
     //Bus
     QString GetIsLowFloor() const;
 
-    //Bus
+    //Trolleybus
     QString GetIsLowFloorT() const;
     QString GetPowerSupply() const;
+
+    //Tram
+    QString GetGauge() const;
+    QString GetIsLowFloorTr() const;
+    QString GetPowerSupplyTr() const;
 
 private slots:
     void on_rbnIsModernizedTrue_toggled(bool checked);

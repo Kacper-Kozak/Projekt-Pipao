@@ -1,39 +1,23 @@
 #ifndef TRAM_H
 #define TRAM_H
-#include "Vehicle.h"
+#include "PublicTransportVehicle.h"
 
-class Tram : public Vehicle {
+class Tram : public PublicTransportVehicle {
 private:
-    int seatingPlaces;
-    int standingPlaces;
-    int sideNumber;
     int gauge;
-    int percentageOfLowFloor;
-    int modernizationYear;
+    QString isLowFloor;
+    QString powerSupply;
 public:
-    Tram(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces, int sideNumber, int gauge, int percentageOfLowFloor, int modernizationYear)
-        : Vehicle(regNum, brand, model, year), seatingPlaces(seatingPlaces), standingPlaces(standingPlaces), sideNumber(sideNumber), gauge(gauge), percentageOfLowFloor(percentageOfLowFloor), modernizationYear(modernizationYear){}
+    Tram(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces, int sideNumber, QString isModernized, int modernizationYear, int gauge, QString isLowFloor, QString powerSupply)
+        : PublicTransportVehicle(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear), gauge(gauge), isLowFloor(isLowFloor), powerSupply(powerSupply) {}
 
-    int getSeatingPlaces(){return seatingPlaces;}
-    void setSeatingPlaces(int se){seatingPlaces = se;}
+    int GetGauge(){return gauge;}
+    void SetGauge(int g){gauge = g;}
 
-    int getStandingPlaces(){return standingPlaces;}
-    void setStandingPlaces(int st){standingPlaces = st;}
+    QString GetIsLowFloor(){return isLowFloor;}
+    void SetIsLowFloor(QString lf){isLowFloor = lf;}
 
-    int getSideNumber(){return sideNumber;}
-    void setSideNumber(int sn){sideNumber = sn;}
-
-    int getGauge(){return gauge;}
-    void setGauge(int g){gauge = g;}
-
-    int getPercentageOfLowFloor(){return percentageOfLowFloor;}
-    void setPercentageOfLowFloor(int lf){percentageOfLowFloor = lf;}
-
-    int getModernizationYear(){return modernizationYear;}
-    void setModernizationYear(int my){modernizationYear = my;}
-
-    QString toString() const override {
-        return "Tram: " + QString::number(seatingPlaces) + " " + QString::number(standingPlaces) + " " + QString::number(sideNumber) + " " + QString::number(gauge) + " " + QString::number(percentageOfLowFloor) + " " + QString::number(modernizationYear) + " " + Vehicle::toString();
-    }
+    QString GetPowerSupply(){return powerSupply;}
+    void SetPowerSupply(QString ps){powerSupply = ps;}
 };
 #endif // TRAM_H

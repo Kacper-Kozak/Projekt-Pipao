@@ -3,6 +3,7 @@
 #include "Truck.h"
 #include "Bus.h"
 #include "Trolleybus.h"
+#include "Tram.h"
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
 
@@ -113,6 +114,33 @@ void MainWindow::on_btnAddVehicle_clicked()
         for(int columns = 0; columns <= 10; columns += 1)
         {
             ui->tblTrolleybuses->setItem(rows,columns,vehicleItem[columns]);
+        }
+    }
+    if(result && mainIndex == 2 && publicTransportIndex == 2)
+    {
+        Tram tram = Tram(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetGauge().toInt(),addvehiclewindow->GetIsLowFloorTr(), addvehiclewindow->GetPowerSupplyTr());
+
+        int rows = ui->tblTrams->rowCount();
+        ui->tblTrams->setRowCount(rows + 1);
+
+        QTableWidgetItem *vehicleItem [] = {
+            new QTableWidgetItem(QString(tram.getBrand())),
+            new QTableWidgetItem(QString(tram.getModel())),
+            new QTableWidgetItem(QString::number(tram.getYear())),
+            new QTableWidgetItem(QString(tram.getRegistrationNumber())),
+            new QTableWidgetItem(QString::number(tram.getSeatingPlaces())),
+            new QTableWidgetItem(QString::number(tram.getStandingPlaces())),
+            new QTableWidgetItem(QString::number(tram.getSideNumber())),
+            new QTableWidgetItem(QString(tram.getIsModernized())),
+            new QTableWidgetItem(QString::number(tram.getModernizationYear())),
+            new QTableWidgetItem(QString::number(tram.GetGauge())),
+            new QTableWidgetItem(QString(tram.GetIsLowFloor())),
+            new QTableWidgetItem(QString(tram.GetPowerSupply())),
+        };
+
+        for(int columns = 0; columns <= 11; columns += 1)
+        {
+            ui->tblTrams->setItem(rows,columns,vehicleItem[columns]);
         }
     }
     delete addvehiclewindow;

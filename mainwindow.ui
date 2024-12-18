@@ -267,6 +267,66 @@
         <height>451</height>
        </rect>
       </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Seating Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Standing Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Gauge</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Power Supply</string>
+       </property>
+      </column>
      </widget>
     </widget>
    </widget>
