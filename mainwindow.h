@@ -18,6 +18,8 @@ public:
 private slots:
     void on_btnAddVehicle_clicked();
 
+    void on_btnRemoveVehicle_clicked();
+
 private:
     Ui::MainWindow *ui;
 };

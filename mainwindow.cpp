@@ -145,3 +145,34 @@ void MainWindow::on_btnAddVehicle_clicked()
     }
     delete addvehiclewindow;
 }
+
+void MainWindow::on_btnRemoveVehicle_clicked()
+{
+    int tabIndex = ui->tabVehicles->currentIndex();
+    if(tabIndex == 0)
+    {
+        int row = ui->tblCars->currentRow();
+        ui->tblCars->removeRow(row);
+    }
+    else if(tabIndex == 1)
+    {
+        int row = ui->tblTrucks->currentRow();
+        ui->tblTrucks->removeRow(row);
+    }
+    else if(tabIndex == 2)
+    {
+        int row = ui->tblBuses->currentRow();
+        ui->tblBuses->removeRow(row);
+    }
+    else if(tabIndex == 3)
+    {
+        int row = ui->tblTrolleybuses->currentRow();
+        ui->tblTrolleybuses->removeRow(row);
+    }
+    else if(tabIndex == 4)
+    {
+        int row = ui->tblTrams->currentRow();
+        ui->tblTrams->removeRow(row);
+    }
+}
+
