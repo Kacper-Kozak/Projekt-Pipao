@@ -16,9 +16,11 @@ SOURCES += \
 HEADERS += \
     Vehicles/Bus.h \
     Vehicles/Car.h \
+    Vehicles/CarCombustion.h \
+    Vehicles/CarElectric.h \
     Vehicles/CombustionDrive.h \
     Vehicles/ElectricDrive.h \
-    Vehicles/PublicTransportVehicle.h \
+    #Vehicles/PublicTransportVehicle.h \
     Vehicles/Tram.h \
     Vehicles/Trolleybus.h \
     Vehicles/Truck.h \
