@@ -14,15 +14,15 @@ SOURCES += \
     mainwindow.cpp
 
 HEADERS += \
-    Bus.h \
-    Car.h \
-    CombustionDrive.h \
-    ElectricDrive.h \
-    PublicTransportVehicle.h \
-    Tram.h \
-    Trolleybus.h \
-    Truck.h \
-    Vehicle.h \
+    Vehicles/Bus.h \
+    Vehicles/Car.h \
+    Vehicles/CombustionDrive.h \
+    Vehicles/ElectricDrive.h \
+    Vehicles/PublicTransportVehicle.h \
+    Vehicles/Tram.h \
+    Vehicles/Trolleybus.h \
+    Vehicles/Truck.h \
+    Vehicles/Vehicle.h \
     VehicleDatabase.h \
     addvehicle.h \
     mainwindow.h

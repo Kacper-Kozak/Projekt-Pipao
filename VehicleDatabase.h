@@ -4,7 +4,7 @@
 #include <memory>
 #include <QString>
 #include <QDebug>
-#include "Vehicle.h"
+#include "Vehicles/Vehicle.h"
 
 using namespace std;
 
