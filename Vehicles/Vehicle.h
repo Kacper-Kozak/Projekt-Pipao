@@ -3,7 +3,8 @@
 
 #include <QString>
 
-class Vehicle {
+class Vehicle
+{
 private:
     QString registrationNumber;
     QString brand;
@@ -36,8 +37,5 @@ public:
             .arg(year);
     }
 };
-
-
-
 
 #endif // VEHICLE_H

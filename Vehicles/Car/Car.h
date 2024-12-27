@@ -9,8 +9,8 @@ private:
     int numberOfDoors;
 
 public:
-    Car(const QString& regNum, const QString& brand, const QString& model, int year, int doors)
-        : Vehicle(regNum, brand, model, year), numberOfDoors(doors) {}
+    Car(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors)
+        : Vehicle(regNum, brand, model, year), numberOfDoors(numberOfDoors) {}
 
     int getNumberOfDoors(){return numberOfDoors;}
     void setNumberOfDoors(int d){numberOfDoors = d;}
