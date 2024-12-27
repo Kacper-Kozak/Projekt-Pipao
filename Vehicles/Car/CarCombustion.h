@@ -4,12 +4,12 @@
 #include "Car.h"
 #include "../../Drives/CombustionDrive.h"
 
-class CarElectric: public Car, public CombustionDrive
+class CarCombustion: public Car, public CombustionDrive
 {
 private:
 
 public:
-    CarElectric(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double tankCap, int engPower)
+    CarCombustion(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double tankCap, int engPower)
         :
         Car(regNum, brand, model, year, numberOfDoors),
         CombustionDrive(tankCap, engPower) {}

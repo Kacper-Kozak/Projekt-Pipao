@@ -21,7 +21,7 @@ public:
         standingPlaces(standingPlaces),
         sideNumber(sideNumber),
         isModernized(isModernized),
-        modernizationYear(modernizationYear){}
+        modernizationYear(modernizationYear) {}
 
     int getSeatingPlaces(){return seatingPlaces;}
     void setSeatingPlaces(int se){seatingPlaces = se;}

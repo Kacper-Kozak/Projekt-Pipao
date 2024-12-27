@@ -10,7 +10,7 @@ class CarHybrid: public Car, public ElectricDrive, public CombustionDrive
 private:
 
 public:
-    CarHybrid(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double battCap, int engPower, double tankCap)
+    CarHybrid(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double battCap, double tankCap, int engPower)
         :
         Car(regNum, brand, model, year, numberOfDoors),
         ElectricDrive(battCap, engPower),
