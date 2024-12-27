@@ -1,0 +1,4 @@
+#ifndef TRUCKELECTRIC_H
+#define TRUCKELECTRIC_H
+
+#endif // TRUCKELECTRIC_H

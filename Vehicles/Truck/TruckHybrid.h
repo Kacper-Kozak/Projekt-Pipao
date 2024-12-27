@@ -1,0 +1,4 @@
+#ifndef TRUCKHYBRID_H
+#define TRUCKHYBRID_H
+
+#endif // TRUCKHYBRID_H

@@ -1,0 +1,4 @@
+#ifndef TRAINELECTRIC_H
+#define TRAINELECTRIC_H
+
+#endif // TRAINELECTRIC_H

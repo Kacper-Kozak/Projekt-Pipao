@@ -1,0 +1,4 @@
+#ifndef BUSCOMBUSTION_H
+#define BUSCOMBUSTION_H
+
+#endif // BUSCOMBUSTION_H

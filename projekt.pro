@@ -15,15 +15,24 @@ SOURCES += \
 
 HEADERS += \
     Vehicles/Bus.h \
+    Vehicles/BusElectric.h \
     Vehicles/Car.h \
+    Vehicles/Car/CarHybrid.h \
     Vehicles/CarCombustion.h \
     Vehicles/CarElectric.h \
     Vehicles/CombustionDrive.h \
     Vehicles/ElectricDrive.h \
-    #Vehicles/PublicTransportVehicle.h \
+    Vehicles/Public Transport/Bus/BusCombustion.h \
+    Vehicles/Public Transport/Bus/BusHybrid.h \
+    Vehicles/Public Transport/Train/Train.h \
+    Vehicles/Public Transport/Train/TrainCombustion.h \
+    Vehicles/Public Transport/Train/TrainElectric.h \
+    Vehicles/PublicTransportVehicle.h \
     Vehicles/Tram.h \
-    Vehicles/Trolleybus.h \
     Vehicles/Truck.h \
+    Vehicles/Truck/TruckCombustion.h \
+    Vehicles/Truck/TruckElectric.h \
+    Vehicles/Truck/TruckHybrid.h \
     Vehicles/Vehicle.h \
     VehicleDatabase.h \
     addvehicle.h \

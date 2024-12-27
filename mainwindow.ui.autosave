@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>799</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="btnAddVehicle">
+    <property name="geometry">
+     <rect>
+      <x>670</x>
+      <y>520</y>
+      <width>111</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Add Vehicle</string>
+    </property>
+   </widget>
+   <widget class="QTabWidget" name="tabVehicles">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>781</width>
+      <height>501</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="Cars">
+     <attribute name="title">
+      <string>Cars</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblCars">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Number Of Doors</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Trucks">
+     <attribute name="title">
+      <string>Trucks</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblTrucks">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Cargo Capacity</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Buses">
+     <attribute name="title">
+      <string>Buses</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblBuses">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Seating Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Standing Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Trolleybuses">
+     <attribute name="title">
+      <string>Trolleybuses</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblTrolleybuses">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Seating Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Standing Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Power Supply</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="Trams">
+     <attribute name="title">
+      <string>Trams</string>
+     </attribute>
+     <widget class="QTableWidget" name="tblTrams">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>761</width>
+        <height>451</height>
+       </rect>
+      </property>
+      <column>
+       <property name="text">
+        <string>Brand</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Model</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Registration Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Seating Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Standing Places</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Side Number</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Modernized</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Modernization Year</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Gauge</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Is Low Floor</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Power Supply</string>
+       </property>
+      </column>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="btnRemoveVehicle">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>520</y>
+      <width>111</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Remove Vehicle</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>799</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
