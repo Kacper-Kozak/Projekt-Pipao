@@ -11,7 +11,10 @@ private:
 
 public:
     CarHybrid(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double battCap, int engPower, double tankCap)
-        : Car(regNum, brand, model, year, numberOfDoors), ElectricDrive(battCap, engPower), CombustionDrive(tankCap, engPower) {}
+        :
+        Car(regNum, brand, model, year, numberOfDoors),
+        ElectricDrive(battCap, engPower),
+        CombustionDrive(tankCap, engPower) {}
 
     QString toString() const override {
         return Car::toString() + ElectricDrive::toString() + CombustionDrive::toString();

@@ -13,8 +13,15 @@ private:
     int modernizationYear;
 
 public:
-    PublicTransportVehicle(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces, int sideNumber, QString isModernized, int modernizationYear)
-        : Vehicle(regNum, brand, model, year), seatingPlaces(seatingPlaces), standingPlaces(standingPlaces), sideNumber(sideNumber), isModernized(isModernized), modernizationYear(modernizationYear){}
+    PublicTransportVehicle(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces,
+                           int standingPlaces, int sideNumber, QString isModernized, int modernizationYear)
+        :
+        Vehicle(regNum, brand, model, year),
+        seatingPlaces(seatingPlaces),
+        standingPlaces(standingPlaces),
+        sideNumber(sideNumber),
+        isModernized(isModernized),
+        modernizationYear(modernizationYear){}
 
     int getSeatingPlaces(){return seatingPlaces;}
     void setSeatingPlaces(int se){seatingPlaces = se;}

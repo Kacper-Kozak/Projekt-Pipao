@@ -15,7 +15,11 @@ public:
     Vehicle();
 
     Vehicle(const QString& regNum, const QString& brand, const QString& model, int year)
-        : registrationNumber(regNum), brand(brand), model(model), year(year) {}
+        :
+        registrationNumber(regNum),
+        brand(brand),
+        model(model),
+        year(year) {}
 
     QString getRegistrationNumber() const { return registrationNumber; }
     void setRegistrationNumber(const QString& regNum) { registrationNumber = regNum; }
@@ -30,7 +34,7 @@ public:
     void setYear(int y) { year = y; }
 
     virtual QString toString() const {
-        return QString("Registration: %1, Brand: %2, Model: %3, Year: %4, Type: %5")
+        return QString("Registration: %1, Brand: %2, Model: %3, Year: %4")
             .arg(registrationNumber)
             .arg(brand)
             .arg(model)

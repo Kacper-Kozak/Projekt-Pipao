@@ -10,7 +10,9 @@ private:
 public:
 
     Truck(const QString& regNum, const QString& brand, const QString& model, int year, int capacity)
-        : Vehicle(regNum, brand, model, year), cargoCapacity(capacity) {}
+        :
+        Vehicle(regNum, brand, model, year),
+        cargoCapacity(capacity) {}
 
     int getCargoCapacity(){return cargoCapacity;}
     void setCargoCapacity(int c){cargoCapacity = c;}
