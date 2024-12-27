@@ -1,7 +1,10 @@
 #ifndef COMBUSTIONVEHICLE_H
+#define COMBUSTIONVEHICLE_H
+
 #include <QString>
 
-class CombustionDrive {
+class CombustionDrive
+{
 private:
     double tankCapacity;
     int enginePower;
@@ -9,15 +12,9 @@ private:
 public:
     CombustionDrive(double tankCap, int engPower): tankCapacity(tankCap), enginePower(engPower){}
 
-    QString ToString() const{
+    QString toString() const {
         return " Drive type: Combustion,  Tank Capacity: " + QString::number(tankCapacity) + ", Engine Power: " + QString::number(enginePower);
     }
 };
-
-
-
-
-
-#define COMBUSTIONVEHICLE_H
 
 #endif // COMBUSTIONVEHICLE_H

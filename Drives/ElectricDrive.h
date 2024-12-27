@@ -1,23 +1,20 @@
 #ifndef ELECTRICDRIVE_H
+#define ELECTRICDRIVE_H
+
 #include <QString>
 
-
-
-
-class ElectricDrive {
+class ElectricDrive
+{
 private:
     double batteryCapacity;
-    double enginePower;
+    int enginePower;
 
 public:
-    ElectricDrive(double BattCap, double engPower): batteryCapacity(BattCap), enginePower(engPower){}
+    ElectricDrive(double battCap, int engPower): batteryCapacity(battCap), enginePower(engPower){}
 
-    QString ToString() const{
+    QString toString() const {
         return " Drive type: Electric, Battery Capacity: " + QString::number(batteryCapacity) + ", Motor Power: " + QString::number(enginePower);
     }
 };
-
-
-#define ELECTRICDRIVE_H
 
 #endif // ELECTRICDRIVE_H

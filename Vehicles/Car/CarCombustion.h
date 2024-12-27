@@ -1,25 +1,20 @@
 #ifndef CARCOMBUSTION_H
 #define CARCOMBUSTION_H
 
-
 #include "Car.h"
-#include "Vehicles/CombustionDrive.h"
+#include "../../Drives/CombustionDrive.h"
 
-
-class CarElectric: public Car, public CombustionDrive {
-
+class CarElectric: public Car, public CombustionDrive
+{
 private:
 
 public:
+    CarElectric(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double tankCap, int engPower)
+        : Car(regNum, brand, model, year, numberOfDoors), CombustionDrive(tankCap, engPower) {}
 
-    CarElectric(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, int capacity, double TankCap, double engPower)
-        : Car(regNum, brand, model, year, numberOfDoors), CombustionDrive(TankCap,engPower) {}
-
-    QString toString() const override   {
-        return Car::toString() + CombustionDrive::ToString();
+    QString toString() const override {
+        return Car::toString() + CombustionDrive::toString();
     }
 };
-
-
 
 #endif // CARCOMBUSTION_H
