@@ -2,7 +2,7 @@
 #define TRUCKELECTRIC_H
 
 #include "Truck.h"
-#include "../../Drives/ElectricDrive.h"
+#include "../ElectricDrive.h"
 
 class TruckElectric: public Truck, public ElectricDrive
 {

@@ -2,8 +2,8 @@
 #define CARHYBRID_H
 
 #include "Car.h"
-#include "../../Drives/ElectricDrive.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../ElectricDrive.h"
+#include "../CombustionDrive.h"
 
 class CarHybrid: public Car, public ElectricDrive, public CombustionDrive
 {

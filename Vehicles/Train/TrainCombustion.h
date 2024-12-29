@@ -2,7 +2,7 @@
 #define TRAINCOMBUSTION_H
 
 #include "Train.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../CombustionDrive.h"
 
 class TrainCombustion: public Train, public CombustionDrive
 {

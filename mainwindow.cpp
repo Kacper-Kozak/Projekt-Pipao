@@ -1,9 +1,8 @@
 #include "mainwindow.h"
 #include "Vehicles/Car/Car.h"
 #include "Vehicles/Truck/Truck.h"
-#include "Vehicles/Public Transport/Bus/Bus.h"
-#include "Vehicles/Public Transport/Bus/BusElectric.h"
-#include "Vehicles/Public Transport/Tram/Tram.h"
+#include "Vehicles/Bus/Bus.h"
+#include "Vehicles/Tram/Tram.h"
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
 

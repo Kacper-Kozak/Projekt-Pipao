@@ -2,8 +2,8 @@
 #define BUSHYBRID_H
 
 #include "Bus.h"
-#include "../../Drives/ElectricDrive.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../ElectricDrive.h"
+#include "../CombustionDrive.h"
 
 class BusHybrid: public Bus, public ElectricDrive, public CombustionDrive
 {

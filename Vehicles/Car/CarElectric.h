@@ -2,7 +2,7 @@
 #define CARELECTRIC_H
 
 #include "Car.h"
-#include "../../Drives/ElectricDrive.h"
+#include "../ElectricDrive.h"
 
 class CarElectric: public Car, public ElectricDrive
 {

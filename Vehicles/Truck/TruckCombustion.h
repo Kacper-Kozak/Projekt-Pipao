@@ -2,7 +2,7 @@
 #define TRUCKCOMBUSTION_H
 
 #include "Truck.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../CombustionDrive.h"
 
 class TruckCombustion: public Truck, public CombustionDrive
 {

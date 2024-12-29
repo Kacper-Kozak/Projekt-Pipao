@@ -2,7 +2,7 @@
 #define TRAINELECTRIC_H
 
 #include "Train.h"
-#include "../../Drives/ElectricDrive.h"
+#include "../ElectricDrive.h"
 
 class TrainElectric: public Train, public ElectricDrive
 {

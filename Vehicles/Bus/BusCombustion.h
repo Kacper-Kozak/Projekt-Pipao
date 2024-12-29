@@ -2,7 +2,7 @@
 #define BUSCOMBUSTION_H
 
 #include "Bus.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../CombustionDrive.h"
 
 class BusCombustion: public Bus, public CombustionDrive
 {

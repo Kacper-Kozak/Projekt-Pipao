@@ -14,22 +14,22 @@ SOURCES += \
     mainwindow.cpp
 
 HEADERS += \
-    Vehicles/Bus.h \
-    Vehicles/BusElectric.h \
-    Vehicles/Car.h \
+    Vehicles/Car/Car.h \
     Vehicles/Car/CarHybrid.h \
-    Vehicles/CarCombustion.h \
-    Vehicles/CarElectric.h \
+    Vehicles/Car/CarCombustion.h \
+    Vehicles/Car/CarElectric.h \
     Vehicles/CombustionDrive.h \
     Vehicles/ElectricDrive.h \
-    Vehicles/Public Transport/Bus/BusCombustion.h \
-    Vehicles/Public Transport/Bus/BusHybrid.h \
-    Vehicles/Public Transport/Train/Train.h \
-    Vehicles/Public Transport/Train/TrainCombustion.h \
-    Vehicles/Public Transport/Train/TrainElectric.h \
+    Vehicles/Bus/Bus.h \
+    Vehicles/Bus/BusElectric.h \
+    Vehicles/Bus/BusCombustion.h \
+    Vehicles/Bus/BusHybrid.h \
+    Vehicles/Train/Train.h \
+    Vehicles/Train/TrainCombustion.h \
+    Vehicles/Train/TrainElectric.h \
     Vehicles/PublicTransportVehicle.h \
-    Vehicles/Tram.h \
-    Vehicles/Truck.h \
+    Vehicles/Tram/Tram.h \
+    Vehicles/Truck/Truck.h \
     Vehicles/Truck/TruckCombustion.h \
     Vehicles/Truck/TruckElectric.h \
     Vehicles/Truck/TruckHybrid.h \

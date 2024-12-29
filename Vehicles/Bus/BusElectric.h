@@ -2,7 +2,7 @@
 #define BUSELECTRIC_H
 
 #include "Bus.h"
-#include "../../Drives/ElectricDrive.h"
+#include "../ElectricDrive.h"
 
 class BusElectric: public Bus, public ElectricDrive
 {

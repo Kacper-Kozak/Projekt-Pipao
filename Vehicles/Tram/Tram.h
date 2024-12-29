@@ -2,7 +2,7 @@
 #define TRAM_H
 
 #include "../PublicTransportVehicle.h"
-#include "../../Drives/ElectricDrive.h"
+#include "../ElectricDrive.h"
 
 class Tram : public PublicTransportVehicle, public ElectricDrive
 {

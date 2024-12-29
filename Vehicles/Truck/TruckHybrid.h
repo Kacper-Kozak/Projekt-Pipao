@@ -2,8 +2,8 @@
 #define TRUCKHYBRID_H
 
 #include "Truck.h"
-#include "../../Drives/ElectricDrive.h"
-#include "../../Drives/CombustionDrive.h"
+#include "../ElectricDrive.h"
+#include "../CombustionDrive.h"
 
 class TruckHybrid: public Truck, public ElectricDrive, public CombustionDrive
 {
