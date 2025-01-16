@@ -2,6 +2,7 @@
 #include "Vehicles/Car/Car.h"
 #include "Vehicles/Truck/Truck.h"
 #include "Vehicles/Bus/Bus.h"
+#include "Vehicles/Bus/BusElectric.h"
 #include "Vehicles/Tram/Tram.h"
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
@@ -81,7 +82,7 @@ void MainWindow::on_btnAddVehicle_clicked()
             new QTableWidgetItem(QString::number(bus.getSideNumber())),
             new QTableWidgetItem(QString(bus.getIsModernized())),
             new QTableWidgetItem(QString::number(bus.getModernizationYear())),
-            new QTableWidgetItem(QString(bus.GetIsLowFloor())),
+            new QTableWidgetItem(QString(bus.getIsLowFloor())),
         };
 
         for(int columns = 0; columns <= 9; columns += 1)
@@ -91,32 +92,35 @@ void MainWindow::on_btnAddVehicle_clicked()
     }
     if(result && mainIndex == 2 && publicTransportIndex == 1)
     {
-        Trolleybus trolleybus = Trolleybus(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloorT(), addvehiclewindow->GetPowerSupply());
+        /*
+        BusElectric buselectric = BusElectric(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloorT(), addvehiclewindow->GetPowerSupply());
 
         int rows = ui->tblTrolleybuses->rowCount();
         ui->tblTrolleybuses->setRowCount(rows + 1);
 
         QTableWidgetItem *vehicleItem [] = {
-            new QTableWidgetItem(QString(trolleybus.getBrand())),
-            new QTableWidgetItem(QString(trolleybus.getModel())),
-            new QTableWidgetItem(QString::number(trolleybus.getYear())),
-            new QTableWidgetItem(QString(trolleybus.getRegistrationNumber())),
-            new QTableWidgetItem(QString::number(trolleybus.getSeatingPlaces())),
-            new QTableWidgetItem(QString::number(trolleybus.getStandingPlaces())),
-            new QTableWidgetItem(QString::number(trolleybus.getSideNumber())),
-            new QTableWidgetItem(QString(trolleybus.getIsModernized())),
-            new QTableWidgetItem(QString::number(trolleybus.getModernizationYear())),
-            new QTableWidgetItem(QString(trolleybus.GetIsLowFloor())),
-            new QTableWidgetItem(QString(trolleybus.GetPowerSupply())),
+            new QTableWidgetItem(QString(buselectric.getBrand())),
+            new QTableWidgetItem(QString(buselectric.getModel())),
+            new QTableWidgetItem(QString::number(buselectric.getYear())),
+            new QTableWidgetItem(QString(buselectric.getRegistrationNumber())),
+            new QTableWidgetItem(QString::number(buselectric.getSeatingPlaces())),
+            new QTableWidgetItem(QString::number(buselectric.getStandingPlaces())),
+            new QTableWidgetItem(QString::number(buselectric.getSideNumber())),
+            new QTableWidgetItem(QString(buselectric.getIsModernized())),
+            new QTableWidgetItem(QString::number(buselectric.getModernizationYear())),
+            new QTableWidgetItem(QString(buselectric.getIsLowFloor())),
+            new QTableWidgetItem(QString(buselectric.getPowerSupply())),
         };
 
         for(int columns = 0; columns <= 10; columns += 1)
         {
             ui->tblTrolleybuses->setItem(rows,columns,vehicleItem[columns]);
         }
+        */
     }
     if(result && mainIndex == 2 && publicTransportIndex == 2)
     {
+        /*
         Tram tram = Tram(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetGauge().toInt(),addvehiclewindow->GetIsLowFloorTr(), addvehiclewindow->GetPowerSupplyTr());
 
         int rows = ui->tblTrams->rowCount();
@@ -132,15 +136,16 @@ void MainWindow::on_btnAddVehicle_clicked()
             new QTableWidgetItem(QString::number(tram.getSideNumber())),
             new QTableWidgetItem(QString(tram.getIsModernized())),
             new QTableWidgetItem(QString::number(tram.getModernizationYear())),
-            new QTableWidgetItem(QString::number(tram.GetGauge())),
-            new QTableWidgetItem(QString(tram.GetIsLowFloor())),
-            new QTableWidgetItem(QString(tram.GetPowerSupply())),
+            new QTableWidgetItem(QString::number(tram.getGauge())),
+            new QTableWidgetItem(QString(tram.getIsLowFloor())),
+            new QTableWidgetItem(QString(tram.getPowerSupply())),
         };
 
         for(int columns = 0; columns <= 11; columns += 1)
         {
             ui->tblTrams->setItem(rows,columns,vehicleItem[columns]);
         }
+            */
     }
     delete addvehiclewindow;
 }

@@ -106,7 +106,7 @@ QString AddVehicle::GetIsLowFloorT() const
         return ui->rbnIsLowFloorFalseT->text();
     }
 }
-
+/*
 QString AddVehicle::GetPowerSupply() const
 {
     if(ui->rbnIsPowerSupplyAC->isChecked())
@@ -119,6 +119,18 @@ QString AddVehicle::GetPowerSupply() const
         return ui->rbnIsPowerSupplyDC->text();
     }
 }
+*/
+
+QString AddVehicle::GetBusElectricBattCap() const{
+    return ui->txtTrolleybusBatCap->text();
+
+}
+QString AddVehicle::GetBusElectricEnginePwr() const{
+    return ui->txtTrolleybusEngPwr->text();
+}
+
+
+
 
 QString AddVehicle::GetGauge() const
 {

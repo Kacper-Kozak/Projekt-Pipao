@@ -43,7 +43,9 @@ public:
 
     //Trolleybus
     QString GetIsLowFloorT() const;
-    QString GetPowerSupply() const;
+    QString GetBusElectricBattCap() const;
+    QString GetBusElectricEnginePwr() const;
+    //QString GetPowerSupply() const; //depreceated
 
     //Tram
     QString GetGauge() const;
