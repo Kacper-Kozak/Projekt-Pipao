@@ -15,6 +15,9 @@ public:
     QString toString() const {
         return " Drive type: Electric, Battery Capacity: " + QString::number(batteryCapacity) + ", Motor Power: " + QString::number(enginePower);
     }
+
+    double getBatteryCapacity(){return batteryCapacity;}
+    int getEnginePower(){return enginePower;}
 };
 
 #endif // ELECTRICDRIVE_H

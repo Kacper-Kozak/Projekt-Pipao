@@ -92,8 +92,8 @@ void MainWindow::on_btnAddVehicle_clicked()
     }
     if(result && mainIndex == 2 && publicTransportIndex == 1)
     {
-        /*
-        BusElectric buselectric = BusElectric(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloorT(), addvehiclewindow->GetPowerSupply());
+
+        BusElectric buselectric = BusElectric(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetIsLowFloorT(), addvehiclewindow->GetBusElectricBattCap(), addvehiclewindow->GetBusElectricEnginePwr());
 
         int rows = ui->tblTrolleybuses->rowCount();
         ui->tblTrolleybuses->setRowCount(rows + 1);
@@ -109,19 +109,28 @@ void MainWindow::on_btnAddVehicle_clicked()
             new QTableWidgetItem(QString(buselectric.getIsModernized())),
             new QTableWidgetItem(QString::number(buselectric.getModernizationYear())),
             new QTableWidgetItem(QString(buselectric.getIsLowFloor())),
-            new QTableWidgetItem(QString(buselectric.getPowerSupply())),
+            new QTableWidgetItem(QString::number(buselectric.getBatteryCapacity())),
+            new QTableWidgetItem(QString::number(buselectric.getEnginePower())),
         };
 
-        for(int columns = 0; columns <= 10; columns += 1)
+        for(int columns = 0; columns <= 11; columns += 1)
         {
             ui->tblTrolleybuses->setItem(rows,columns,vehicleItem[columns]);
         }
-        */
+
     }
     if(result && mainIndex == 2 && publicTransportIndex == 2)
     {
-        /*
-        Tram tram = Tram(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(), addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(), addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(), addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(), addvehiclewindow->GetGauge().toInt(),addvehiclewindow->GetIsLowFloorTr(), addvehiclewindow->GetPowerSupplyTr());
+
+
+
+
+        Tram tram = Tram(addvehiclewindow->GetRegistrationNumber(), addvehiclewindow->GetBrand(), addvehiclewindow->GetModel(),
+                         addvehiclewindow->GetYear().toInt(), addvehiclewindow->GetSeatingPlaces().toInt(),
+                         addvehiclewindow->GetStandingPlaces().toInt(), addvehiclewindow->GetSideNumber().toInt(),
+                         addvehiclewindow->GetIsModernized(), addvehiclewindow->GetModernizationYear().toInt(),
+                         addvehiclewindow->GetGauge().toInt(),addvehiclewindow->GetIsLowFloorTr(),addvehiclewindow->GetPowerSupplyTr(),  addvehiclewindow->GetTramBattCap(),
+                         addvehiclewindow->GetTramEnginePwr());
 
         int rows = ui->tblTrams->rowCount();
         ui->tblTrams->setRowCount(rows + 1);
@@ -139,13 +148,15 @@ void MainWindow::on_btnAddVehicle_clicked()
             new QTableWidgetItem(QString::number(tram.getGauge())),
             new QTableWidgetItem(QString(tram.getIsLowFloor())),
             new QTableWidgetItem(QString(tram.getPowerSupply())),
+            new QTableWidgetItem(QString::number(tram.getBatteryCapacity())),
+            new QTableWidgetItem(QString::number(tram.getEnginePower()))
         };
 
-        for(int columns = 0; columns <= 11; columns += 1)
+        for(int columns = 0; columns <= 13; columns += 1)
         {
             ui->tblTrams->setItem(rows,columns,vehicleItem[columns]);
         }
-            */
+
     }
     delete addvehiclewindow;
 }

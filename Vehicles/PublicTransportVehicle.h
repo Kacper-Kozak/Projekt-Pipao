@@ -1,7 +1,7 @@
 #ifndef PUBLICTRANSPORTVEHICLE_H
 #define PUBLICTRANSPORTVEHICLE_H
 
-#include "../Vehicle.h"
+#include "Vehicle.h"
 
 class PublicTransportVehicle : public Vehicle
 {

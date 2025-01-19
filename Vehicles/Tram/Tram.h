@@ -16,10 +16,10 @@ public:
          QString isModernized, int modernizationYear, int gauge, QString isLowFloor, QString powerSupply, double battCap, int engPower)
         :
         PublicTransportVehicle(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),
+        ElectricDrive(battCap, engPower),
         gauge(gauge),
         isLowFloor(isLowFloor),
-        powerSupply(powerSupply),
-        ElectricDrive(battCap, engPower) {}
+        powerSupply(powerSupply) {}
 
     int getGauge(){return gauge;}
     void setGauge(int g){gauge = g;}

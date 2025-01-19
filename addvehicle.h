@@ -43,14 +43,19 @@ public:
 
     //Trolleybus
     QString GetIsLowFloorT() const;
-    QString GetBusElectricBattCap() const;
-    QString GetBusElectricEnginePwr() const;
+    double GetBusElectricBattCap() const;
+    int GetBusElectricEnginePwr() const;
     //QString GetPowerSupply() const; //depreceated
 
     //Tram
     QString GetGauge() const;
     QString GetIsLowFloorTr() const;
     QString GetPowerSupplyTr() const;
+    double GetTramBattCap() const;
+    int GetTramEnginePwr() const;
+
+
+
 
 private slots:
     void on_rbnIsModernizedTrue_toggled(bool checked);
