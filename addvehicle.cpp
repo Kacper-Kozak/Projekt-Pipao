@@ -30,7 +30,7 @@ QString AddVehicle::GetModel() const
 
 QString AddVehicle::GetYear() const
 {
-    return ui->txtYear->text();
+    return ui->sbxYear->text();
 }
 
 QString AddVehicle::GetRegistrationNumber() const
@@ -40,22 +40,22 @@ QString AddVehicle::GetRegistrationNumber() const
 
 QString AddVehicle::GetNumberOfDoors() const
 {
-    return ui->txtNumberOfDoors->text();
+    return ui->sbxNumberOfDoors->text();
 }
 
 QString AddVehicle::GetCargoCapacity() const
 {
-    return ui->txtCargoCapacity->text();
+    return ui->sbxCargoCapacity->text();
 }
 
 QString AddVehicle::GetSeatingPlaces() const
 {
-    return ui->txtSeatingPlaces->text();
+    return ui->sbxSeatingPlaces->text();
 }
 
 QString AddVehicle::GetStandingPlaces() const
 {
-    return ui->txtStandingPlaces->text();
+    return ui->sbxStandingPlaces->text();
 }
 
 QString AddVehicle::GetSideNumber() const
@@ -78,7 +78,7 @@ QString AddVehicle::GetIsModernized() const
 
 QString AddVehicle::GetModernizationYear() const
 {
-    return ui->txtModernizationYear->text();
+    return ui->sbxModernizationYear->text();
 }
 
 QString AddVehicle::GetIsLowFloor() const
@@ -140,7 +140,7 @@ int AddVehicle::GetTramEnginePwr() const{
 
 QString AddVehicle::GetGauge() const
 {
-    return ui->txtGauge->text();
+    return ui->sbxGauge->text();
 }
 
 QString AddVehicle::GetIsLowFloorTr() const
@@ -173,7 +173,7 @@ void AddVehicle::on_rbnIsModernizedTrue_toggled(bool checked)
 {
     if(checked)
     {
-        ui->txtModernizationYear->setReadOnly(false);
+        ui->sbxModernizationYear->setReadOnly(false);
     }
 }
 
@@ -181,8 +181,8 @@ void AddVehicle::on_rbnIsModernizedFalse_toggled(bool checked)
 {
     if(checked)
     {
-        ui->txtModernizationYear->setReadOnly(true);
-        ui->txtModernizationYear->clear();
+        ui->sbxModernizationYear->setReadOnly(true);
+        ui->sbxModernizationYear->clear();
     }
 }
 

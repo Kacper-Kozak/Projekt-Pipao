@@ -55,7 +55,7 @@
       <string>Number Of Doors:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="txtNumberOfDoors">
+    <widget class="QSpinBox" name="sbxNumberOfDoors">
      <property name="geometry">
       <rect>
        <x>150</x>
@@ -63,6 +63,12 @@
        <width>171</width>
        <height>22</height>
       </rect>
+     </property>
+     <property name="minimum">
+      <number>1</number>
+     </property>
+     <property name="maximum">
+      <number>99</number>
      </property>
     </widget>
    </widget>
@@ -83,7 +89,7 @@
       <string>Cargo Capacity:</string>
      </property>
     </widget>
-    <widget class="QLineEdit" name="txtCargoCapacity">
+    <widget class="QSpinBox" name="sbxCargoCapacity">
      <property name="geometry">
       <rect>
        <x>150</x>
@@ -91,6 +97,9 @@
        <width>171</width>
        <height>22</height>
       </rect>
+     </property>
+     <property name="maximum">
+      <number>99999999</number>
      </property>
     </widget>
    </widget>
@@ -108,7 +117,7 @@
       </rect>
      </property>
      <property name="currentIndex">
-      <number>3</number>
+      <number>2</number>
      </property>
      <widget class="QWidget" name="Bus">
       <attribute name="title">
@@ -448,19 +457,6 @@
         <string>Gauge:</string>
        </property>
       </widget>
-      <widget class="QLineEdit" name="txtGauge">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>10</y>
-         <width>171</width>
-         <height>22</height>
-        </rect>
-       </property>
-       <property name="readOnly">
-        <bool>false</bool>
-       </property>
-      </widget>
       <widget class="QLineEdit" name="txtTramBatCap">
        <property name="geometry">
         <rect>
@@ -513,6 +509,19 @@
         <bool>false</bool>
        </property>
       </widget>
+      <widget class="QSpinBox" name="sbxGauge">
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>10</y>
+         <width>171</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="maximum">
+        <number>9999</number>
+       </property>
+      </widget>
      </widget>
      <widget class="QWidget" name="Train">
       <attribute name="title">
@@ -531,26 +540,6 @@
      </property>
      <property name="text">
       <string>Standing Places:</string>
-     </property>
-    </widget>
-    <widget class="QLineEdit" name="txtSeatingPlaces">
-     <property name="geometry">
-      <rect>
-       <x>150</x>
-       <y>10</y>
-       <width>171</width>
-       <height>22</height>
-      </rect>
-     </property>
-    </widget>
-    <widget class="QLineEdit" name="txtStandingPlaces">
-     <property name="geometry">
-      <rect>
-       <x>150</x>
-       <y>40</y>
-       <width>171</width>
-       <height>22</height>
-      </rect>
      </property>
     </widget>
     <widget class="QLabel" name="lblSeatingPlaces">
@@ -600,19 +589,6 @@
      </property>
      <property name="text">
       <string>Modernization Year:</string>
-     </property>
-    </widget>
-    <widget class="QLineEdit" name="txtModernizationYear">
-     <property name="geometry">
-      <rect>
-       <x>150</x>
-       <y>130</y>
-       <width>171</width>
-       <height>22</height>
-      </rect>
-     </property>
-     <property name="readOnly">
-      <bool>true</bool>
      </property>
     </widget>
     <widget class="QLabel" name="lblIsModernized">
@@ -679,6 +655,51 @@
       </property>
      </widget>
     </widget>
+    <widget class="QSpinBox" name="sbxSeatingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>10</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <number>1</number>
+     </property>
+     <property name="maximum">
+      <number>999</number>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="sbxStandingPlaces">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>40</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <number>1</number>
+     </property>
+     <property name="maximum">
+      <number>999</number>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="sbxModernizationYear">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>130</y>
+       <width>171</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="maximum">
+      <number>9999</number>
+     </property>
+    </widget>
    </widget>
   </widget>
   <widget class="QLabel" name="lblBrand">
@@ -727,16 +748,6 @@
     </rect>
    </property>
   </widget>
-  <widget class="QLineEdit" name="txtYear">
-   <property name="geometry">
-    <rect>
-     <x>150</x>
-     <y>70</y>
-     <width>171</width>
-     <height>22</height>
-    </rect>
-   </property>
-  </widget>
   <widget class="QLineEdit" name="txtBrand">
    <property name="geometry">
     <rect>
@@ -771,6 +782,19 @@
    </property>
    <property name="text">
     <string>Model:</string>
+   </property>
+  </widget>
+  <widget class="QSpinBox" name="sbxYear">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>70</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="maximum">
+    <number>9999</number>
    </property>
   </widget>
  </widget>
