@@ -17,13 +17,13 @@
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>610</y>
-     <width>481</width>
+     <y>620</y>
+     <width>471</width>
      <height>31</height>
     </rect>
    </property>
    <property name="standardButtons">
-    <set>QDialogButtonBox::NoButton</set>
+    <set>QDialogButtonBox::StandardButton::Cancel|QDialogButtonBox::StandardButton::Ok</set>
    </property>
   </widget>
   <widget class="QTabWidget" name="tabVehicles">
@@ -108,7 +108,7 @@
       </rect>
      </property>
      <property name="currentIndex">
-      <number>0</number>
+      <number>3</number>
      </property>
      <widget class="QWidget" name="Bus">
       <attribute name="title">
@@ -514,24 +514,9 @@
        </property>
       </widget>
      </widget>
-     <widget class="QWidget" name="Metro">
-      <attribute name="title">
-       <string>Metro</string>
-      </attribute>
-     </widget>
      <widget class="QWidget" name="Train">
       <attribute name="title">
        <string>Train</string>
-      </attribute>
-     </widget>
-     <widget class="QWidget" name="Monorail">
-      <attribute name="title">
-       <string>Monorail</string>
-      </attribute>
-     </widget>
-     <widget class="QWidget" name="Plane">
-      <attribute name="title">
-       <string>Plane</string>
       </attribute>
      </widget>
     </widget>
