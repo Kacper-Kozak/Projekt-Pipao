@@ -12,6 +12,11 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    ui->tblBuses->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->tblTrolleybuses->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->tblCars->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->tblTrams->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->tblTrucks->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 MainWindow::~MainWindow()
