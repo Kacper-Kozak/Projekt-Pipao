@@ -6,18 +6,18 @@
 
 class TrainCombustion: public Train, public CombustionDrive
 {
-private:
+protected:
 
 public:
-    TrainCombustion(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces,
-                    int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, double tankCap, int engPower)
+    TrainCombustion(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
+                    int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double tankCap, double engPower)
         :
-        Train(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages),
+        Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         CombustionDrive(tankCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Train::toString() + CombustionDrive::toString();
-    }
+    }*/
 };
 
 #endif // TRAINCOMBUSTION_H

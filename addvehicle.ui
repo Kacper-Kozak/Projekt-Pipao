@@ -7,38 +7,38 @@
     <x>0</x>
     <y>0</y>
     <width>392</width>
-    <height>632</height>
+    <height>668</height>
    </rect>
   </property>
   <property name="maximumSize">
    <size>
     <width>392</width>
-    <height>632</height>
+    <height>668</height>
    </size>
   </property>
   <property name="windowTitle">
-   <string>Dialog</string>
+   <string>Add Vehicle</string>
   </property>
   <widget class="QDialogButtonBox" name="btnOKCancel">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>620</y>
-     <width>471</width>
+     <y>630</y>
+     <width>371</width>
      <height>31</height>
     </rect>
    </property>
    <property name="standardButtons">
-    <set>QDialogButtonBox::NoButton</set>
+    <set>QDialogButtonBox::StandardButton::Cancel|QDialogButtonBox::StandardButton::Ok</set>
    </property>
   </widget>
   <widget class="QTabWidget" name="tabVehicles">
    <property name="geometry">
     <rect>
      <x>10</x>
-     <y>160</y>
+     <y>280</y>
      <width>371</width>
-     <height>451</height>
+     <height>341</height>
     </rect>
    </property>
    <property name="currentIndex">
@@ -48,35 +48,6 @@
     <attribute name="title">
      <string>Car</string>
     </attribute>
-    <widget class="QLabel" name="lblNumberOfDoors">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>10</y>
-       <width>131</width>
-       <height>21</height>
-      </rect>
-     </property>
-     <property name="text">
-      <string>Number Of Doors:</string>
-     </property>
-    </widget>
-    <widget class="QSpinBox" name="sbxNumberOfDoors">
-     <property name="geometry">
-      <rect>
-       <x>150</x>
-       <y>10</y>
-       <width>171</width>
-       <height>22</height>
-      </rect>
-     </property>
-     <property name="minimum">
-      <number>1</number>
-     </property>
-     <property name="maximum">
-      <number>99</number>
-     </property>
-    </widget>
    </widget>
    <widget class="QWidget" name="Truck">
     <attribute name="title">
@@ -119,7 +90,7 @@
        <x>10</x>
        <y>160</y>
        <width>341</width>
-       <height>251</height>
+       <height>141</height>
       </rect>
      </property>
      <property name="currentIndex">
@@ -194,198 +165,10 @@
        </widget>
       </widget>
      </widget>
-     <widget class="QWidget" name="Trolleybus">
-      <attribute name="title">
-       <string>Trolleybus</string>
-      </attribute>
-      <widget class="QLabel" name="lblIsLowFloorT">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>10</y>
-         <width>131</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Is Low Floor:</string>
-       </property>
-      </widget>
-      <widget class="QGroupBox" name="grp2">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>10</y>
-         <width>181</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="title">
-        <string/>
-       </property>
-       <widget class="QRadioButton" name="rbnIsLowFloorTrueT">
-        <property name="geometry">
-         <rect>
-          <x>10</x>
-          <y>0</y>
-          <width>81</width>
-          <height>20</height>
-         </rect>
-        </property>
-        <property name="mouseTracking">
-         <bool>true</bool>
-        </property>
-        <property name="text">
-         <string>True</string>
-        </property>
-        <property name="checked">
-         <bool>false</bool>
-        </property>
-       </widget>
-       <widget class="QRadioButton" name="rbnIsLowFloorFalseT">
-        <property name="geometry">
-         <rect>
-          <x>100</x>
-          <y>0</y>
-          <width>81</width>
-          <height>20</height>
-         </rect>
-        </property>
-        <property name="mouseTracking">
-         <bool>true</bool>
-        </property>
-        <property name="text">
-         <string>False</string>
-        </property>
-        <property name="checked">
-         <bool>true</bool>
-        </property>
-       </widget>
-      </widget>
-      <widget class="QLabel" name="lblGauge_2">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>40</y>
-         <width>131</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Battery capacity:</string>
-       </property>
-      </widget>
-      <widget class="QLineEdit" name="txtTrolleybusBatCap">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>40</y>
-         <width>171</width>
-         <height>22</height>
-        </rect>
-       </property>
-       <property name="readOnly">
-        <bool>false</bool>
-       </property>
-      </widget>
-      <widget class="QLabel" name="lblGauge_3">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>70</y>
-         <width>131</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Engine power:</string>
-       </property>
-      </widget>
-      <widget class="QLineEdit" name="txtTrolleybusEngPwr">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>70</y>
-         <width>171</width>
-         <height>22</height>
-        </rect>
-       </property>
-       <property name="readOnly">
-        <bool>false</bool>
-       </property>
-      </widget>
-     </widget>
      <widget class="QWidget" name="Tram">
       <attribute name="title">
        <string>Tram</string>
       </attribute>
-      <widget class="QLabel" name="lblPowerSupplyTr">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>70</y>
-         <width>131</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Power Supply:</string>
-       </property>
-      </widget>
-      <widget class="QGroupBox" name="grp4">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>70</y>
-         <width>181</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="autoFillBackground">
-        <bool>false</bool>
-       </property>
-       <property name="title">
-        <string/>
-       </property>
-       <widget class="QRadioButton" name="rbnIsPowerSupplyDCTr">
-        <property name="geometry">
-         <rect>
-          <x>100</x>
-          <y>0</y>
-          <width>81</width>
-          <height>20</height>
-         </rect>
-        </property>
-        <property name="mouseTracking">
-         <bool>true</bool>
-        </property>
-        <property name="text">
-         <string>DC</string>
-        </property>
-        <property name="checked">
-         <bool>true</bool>
-        </property>
-       </widget>
-       <widget class="QRadioButton" name="rbnIsPowerSupplyACTr">
-        <property name="geometry">
-         <rect>
-          <x>10</x>
-          <y>0</y>
-          <width>81</width>
-          <height>20</height>
-         </rect>
-        </property>
-        <property name="mouseTracking">
-         <bool>true</bool>
-        </property>
-        <property name="text">
-         <string>AC</string>
-        </property>
-        <property name="checked">
-         <bool>false</bool>
-        </property>
-       </widget>
-      </widget>
       <widget class="QLabel" name="lblIsLowFloorTr">
        <property name="geometry">
         <rect>
@@ -463,58 +246,6 @@
         <string>Gauge:</string>
        </property>
       </widget>
-      <widget class="QLineEdit" name="txtTramBatCap">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>100</y>
-         <width>171</width>
-         <height>22</height>
-        </rect>
-       </property>
-       <property name="readOnly">
-        <bool>false</bool>
-       </property>
-      </widget>
-      <widget class="QLabel" name="lblGauge_4">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>130</y>
-         <width>91</width>
-         <height>16</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Engine power:</string>
-       </property>
-      </widget>
-      <widget class="QLabel" name="lblGauge_5">
-       <property name="geometry">
-        <rect>
-         <x>10</x>
-         <y>100</y>
-         <width>91</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="text">
-        <string>Battery capacity:</string>
-       </property>
-      </widget>
-      <widget class="QLineEdit" name="txtTramEngPwr">
-       <property name="geometry">
-        <rect>
-         <x>140</x>
-         <y>130</y>
-         <width>171</width>
-         <height>21</height>
-        </rect>
-       </property>
-       <property name="readOnly">
-        <bool>false</bool>
-       </property>
-      </widget>
       <widget class="QSpinBox" name="sbxGauge">
        <property name="geometry">
         <rect>
@@ -525,7 +256,7 @@
         </rect>
        </property>
        <property name="maximum">
-        <number>9999</number>
+        <number>3000</number>
        </property>
       </widget>
      </widget>
@@ -533,6 +264,58 @@
       <attribute name="title">
        <string>Train</string>
       </attribute>
+      <widget class="QSpinBox" name="sbxGaugeTrain">
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>10</y>
+         <width>171</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="maximum">
+        <number>3000</number>
+       </property>
+      </widget>
+      <widget class="QLabel" name="lblGaugeTrain">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>131</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Gauge:</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="lblNumberOfCarriages">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>40</y>
+         <width>131</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Number Of Carriages:</string>
+       </property>
+      </widget>
+      <widget class="QSpinBox" name="sbxNumberOfCarriages">
+       <property name="geometry">
+        <rect>
+         <x>140</x>
+         <y>40</y>
+         <width>171</width>
+         <height>22</height>
+        </rect>
+       </property>
+       <property name="maximum">
+        <number>3000</number>
+       </property>
+      </widget>
      </widget>
     </widget>
     <widget class="QLabel" name="lblStandingPlaces">
@@ -674,7 +457,7 @@
       <number>1</number>
      </property>
      <property name="maximum">
-      <number>999</number>
+      <number>2000</number>
      </property>
     </widget>
     <widget class="QSpinBox" name="sbxStandingPlaces">
@@ -690,7 +473,7 @@
       <number>1</number>
      </property>
      <property name="maximum">
-      <number>999</number>
+      <number>2000</number>
      </property>
     </widget>
     <widget class="QSpinBox" name="sbxModernizationYear">
@@ -703,7 +486,7 @@
       </rect>
      </property>
      <property name="maximum">
-      <number>9999</number>
+      <number>10000</number>
      </property>
     </widget>
    </widget>
@@ -799,8 +582,174 @@
      <height>22</height>
     </rect>
    </property>
+   <property name="minimum">
+    <number>1</number>
+   </property>
    <property name="maximum">
-    <number>9999</number>
+    <number>10000</number>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblEnginePower">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>190</y>
+     <width>131</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Engine power:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblTypeOfDrive">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>160</y>
+     <width>131</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Type of drive:</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cbxTypeOfDrive">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>160</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <item>
+    <property name="text">
+     <string>Combustion</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Hybrid</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Electric</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QSpinBox" name="sbxNumberOfDoors">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>130</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="minimum">
+    <number>1</number>
+   </property>
+   <property name="maximum">
+    <number>100</number>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblNumberOfDoors">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>130</y>
+     <width>131</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Number Of Doors:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblBatteryCapacity">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>250</y>
+     <width>131</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Battery capacity:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblBatteryCapacity_2">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>220</y>
+     <width>131</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Tank capacity:</string>
+   </property>
+  </widget>
+  <widget class="QDoubleSpinBox" name="sbxEnginePower">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>190</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="minimum">
+    <double>0.010000000000000</double>
+   </property>
+   <property name="maximum">
+    <double>100000000.000000000000000</double>
+   </property>
+   <property name="singleStep">
+    <double>0.010000000000000</double>
+   </property>
+  </widget>
+  <widget class="QDoubleSpinBox" name="sbxTankCapacity">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>220</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="minimum">
+    <double>0.010000000000000</double>
+   </property>
+   <property name="maximum">
+    <double>1000000.000000000000000</double>
+   </property>
+   <property name="singleStep">
+    <double>0.010000000000000</double>
+   </property>
+  </widget>
+  <widget class="QDoubleSpinBox" name="sbxBatteryCapacity">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>250</y>
+     <width>171</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="minimum">
+    <double>0.010000000000000</double>
+   </property>
+   <property name="maximum">
+    <double>1000000.000000000000000</double>
+   </property>
+   <property name="singleStep">
+    <double>0.010000000000000</double>
    </property>
   </widget>
  </widget>

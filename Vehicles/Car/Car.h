@@ -5,21 +5,15 @@
 
 class Car: public Vehicle
 {
-private:
-    int numberOfDoors;
+protected:
 
 public:
-    Car(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors)
-        :
-        Vehicle(regNum, brand, model, year),
-        numberOfDoors(numberOfDoors) {}
+    Car(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive)
+        : Vehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive) {}
 
-    int getNumberOfDoors(){return numberOfDoors;}
-    void setNumberOfDoors(int d){numberOfDoors = d;}
-
-    QString toString() const override {
+    /*QString toString() const override {
         return "Car| Number of doors: " + QString::number(numberOfDoors) + ", " + Vehicle::toString();
-    }
+    }*/
 };
 
 #endif // CAR_H

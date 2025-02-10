@@ -6,20 +6,20 @@
 class Truck: public Vehicle
 {
 private:
-    int cargoCapacity;
+    double cargoCapacity;
 
 public:
-    Truck(const QString& regNum, const QString& brand, const QString& model, int year, int cargoCapacity)
+    Truck(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, double cargoCapacity)
         :
-        Vehicle(regNum, brand, model, year),
+        Vehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         cargoCapacity(cargoCapacity) {}
 
-    int getCargoCapacity(){return cargoCapacity;}
-    void setCargoCapacity(int c){cargoCapacity = c;}
+    double getCargoCapacity(){return cargoCapacity;}
+    void setCargoCapacity(double c){cargoCapacity = c;}
 
-    QString toString() const override   {
+    /*QString toString() const override   {
         return "Truck| Cargo capacity: " + QString::number(cargoCapacity) + ", " + Vehicle::toString();
-    }
+    }*/
 };
 
 #endif // TRUCK_H

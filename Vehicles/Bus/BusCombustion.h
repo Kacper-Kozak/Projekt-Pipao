@@ -9,15 +9,15 @@ class BusCombustion: public Bus, public CombustionDrive
 private:
 
 public:
-    BusCombustion(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces,
-                  int sideNumber, QString isModernized, int modernizationYear, QString isLowFloor, double tankCap, int engPower)
+    BusCombustion(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
+                  int sideNumber, QString isModernized, int modernizationYear, QString isLowFloor, double tankCap, double engPower)
         :
-        Bus(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, isLowFloor),
+        Bus(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, isLowFloor),
         CombustionDrive(tankCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Bus::toString() + CombustionDrive::toString();
-    }
+    }*/
 };
 
 #endif // BUSCOMBUSTION_H

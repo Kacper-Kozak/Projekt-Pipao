@@ -9,14 +9,14 @@ class TruckCombustion: public Truck, public CombustionDrive
 private:
 
 public:
-    TruckCombustion(const QString& regNum, const QString& brand, const QString& model, int year, int cargoCapacity, double tankCap, int engPower)
+    TruckCombustion(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, double cargoCapacity, double tankCap, double engPower)
         :
-        Truck(regNum, brand, model, year, cargoCapacity),
+        Truck(regNum, brand, model, year, numberOfDoors, typeOfDrive, cargoCapacity),
         CombustionDrive(tankCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Truck::toString() + CombustionDrive::toString();
-    }
+    }*/
 };
 
 #endif // TRUCKCOMBUSTION_H

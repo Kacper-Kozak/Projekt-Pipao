@@ -28,9 +28,9 @@ QString AddVehicle::GetModel() const
     return ui->txtModel->text();
 }
 
-QString AddVehicle::GetYear() const
+int AddVehicle::GetYear() const
 {
-    return ui->sbxYear->text();
+    return ui->sbxYear->text().toInt();
 }
 
 QString AddVehicle::GetRegistrationNumber() const
@@ -38,14 +38,34 @@ QString AddVehicle::GetRegistrationNumber() const
     return ui->txtRegistrationNumber->text();
 }
 
-QString AddVehicle::GetNumberOfDoors() const
+int AddVehicle::GetNumberOfDoors() const
 {
-    return ui->sbxNumberOfDoors->text();
+    return ui->sbxNumberOfDoors->text().toInt();
 }
 
-QString AddVehicle::GetCargoCapacity() const
+QString AddVehicle::GetTypeOfDrive() const
 {
-    return ui->sbxCargoCapacity->text();
+    return ui->cbxTypeOfDrive->currentText();
+}
+
+double AddVehicle::GetEnginePower() const
+{
+    return  ui->sbxEnginePower->value();
+}
+
+double AddVehicle::GetTankCapacity() const
+{
+    return  ui->sbxTankCapacity->value();
+}
+
+double AddVehicle::GetBatteryCapacity() const
+{
+    return ui->sbxBatteryCapacity->value();
+}
+
+double AddVehicle::GetCargoCapacity() const
+{
+    return ui->sbxCargoCapacity->value();
 }
 
 QString AddVehicle::GetSeatingPlaces() const
@@ -94,53 +114,9 @@ QString AddVehicle::GetIsLowFloor() const
     }
 }
 
-QString AddVehicle::GetIsLowFloorT() const
+int AddVehicle::GetGauge() const
 {
-    if(ui->rbnIsLowFloorTrueT->isChecked())
-    {
-        return ui->rbnIsLowFloorTrueT->text();
-    }
-
-    if(ui->rbnIsLowFloorFalseT->isChecked())
-    {
-        return ui->rbnIsLowFloorFalseT->text();
-    }
-}
-/* depreceated
-QString AddVehicle::GetPowerSupply() const
-{
-    if(ui->rbnIsPowerSupplyAC->isChecked())
-    {
-        return ui->rbnIsPowerSupplyAC->text();
-    }
-
-    if(ui->rbnIsPowerSupplyDC->isChecked())
-    {
-        return ui->rbnIsPowerSupplyDC->text();
-    }
-}
-*/
-
-double AddVehicle::GetBusElectricBattCap() const{
-    return  ui->txtTrolleybusBatCap->text().toDouble();
-
-}
-int AddVehicle::GetBusElectricEnginePwr() const{
-    return ui->txtTrolleybusEngPwr->text().toInt();
-}
-
-double AddVehicle::GetTramBattCap() const{
-    return  ui->txtTramBatCap->text().toDouble();
-
-}
-int AddVehicle::GetTramEnginePwr() const{
-    return ui->txtTramEngPwr->text().toDouble();
-}
-
-
-QString AddVehicle::GetGauge() const
-{
-    return ui->sbxGauge->text();
+    return ui->sbxGauge->text().toInt();
 }
 
 QString AddVehicle::GetIsLowFloorTr() const
@@ -153,19 +129,6 @@ QString AddVehicle::GetIsLowFloorTr() const
     if(ui->rbnIsLowFloorFalseTr->isChecked())
     {
         return ui->rbnIsLowFloorFalseTr->text();
-    }
-}
-
-QString AddVehicle::GetPowerSupplyTr() const
-{
-    if(ui->rbnIsPowerSupplyACTr->isChecked())
-    {
-        return ui->rbnIsPowerSupplyACTr->text();
-    }
-
-    if(ui->rbnIsPowerSupplyDCTr->isChecked())
-    {
-        return ui->rbnIsPowerSupplyDCTr->text();
     }
 }
 
@@ -184,6 +147,16 @@ void AddVehicle::on_rbnIsModernizedFalse_toggled(bool checked)
         ui->sbxModernizationYear->setReadOnly(true);
         ui->sbxModernizationYear->clear();
     }
+}
+
+int AddVehicle::GetGaugeTrain() const
+{
+    return ui->sbxGaugeTrain->value();
+}
+
+int AddVehicle::GetNumberOfCarriages() const
+{
+    return ui->sbxNumberOfCarriages->value();
 }
 
 AddVehicle::~AddVehicle()

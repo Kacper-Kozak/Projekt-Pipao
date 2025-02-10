@@ -5,21 +5,18 @@
 
 class Vehicle
 {
-private:
+protected:
     QString registrationNumber;
     QString brand;
     QString model;
     int year;
-
+    int numberOfDoors;
+    QString typeOfDrive;
 public:
     Vehicle();
 
-    Vehicle(const QString& regNum, const QString& brand, const QString& model, int year)
-        :
-        registrationNumber(regNum),
-        brand(brand),
-        model(model),
-        year(year) {}
+    Vehicle(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive)
+        : registrationNumber(regNum), brand(brand), model(model), year(year), numberOfDoors(numberOfDoors), typeOfDrive(typeOfDrive) {}
 
     QString getRegistrationNumber() const { return registrationNumber; }
     void setRegistrationNumber(const QString& regNum) { registrationNumber = regNum; }
@@ -33,13 +30,19 @@ public:
     int getYear() const { return year; }
     void setYear(int y) { year = y; }
 
-    virtual QString toString() const {
+    int getNumberOfDoors(){return numberOfDoors;}
+    void setNumberOfDoors(int d){numberOfDoors = d;}
+
+    QString getTypeOfDrive() const { return typeOfDrive; }
+    void setTypeOfDrive(const QString& top) { typeOfDrive = top; }
+
+    /*virtual QString toString() const {
         return QString("Registration: %1, Brand: %2, Model: %3, Year: %4")
             .arg(registrationNumber)
             .arg(brand)
             .arg(model)
             .arg(year);
-    }
+    }*/
 };
 
 #endif // VEHICLE_H

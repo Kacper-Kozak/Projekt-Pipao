@@ -5,16 +5,18 @@
 
 class CombustionDrive
 {
-private:
+protected:
     double tankCapacity;
-    int enginePower;
-
+    double enginePower;
 public:
-    CombustionDrive(double tankCap, int engPower): tankCapacity(tankCap), enginePower(engPower){}
+    CombustionDrive(double tankCap, double engPower): tankCapacity(tankCap), enginePower(engPower){}
 
-    QString toString() const {
+    /*QString toString() const {
         return " Drive type: Combustion,  Tank Capacity: " + QString::number(tankCapacity) + ", Engine Power: " + QString::number(enginePower);
-    }
+    }*/
+
+    double getTankCapacity() { return tankCapacity; }
+    double getEnginePower() { return enginePower; }
 };
 
 #endif // COMBUSTIONVEHICLE_H

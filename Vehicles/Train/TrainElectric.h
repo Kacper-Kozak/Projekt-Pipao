@@ -6,18 +6,18 @@
 
 class TrainElectric: public Train, public ElectricDrive
 {
-private:
+protected:
 
 public:
-    TrainElectric(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces,
-                  int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, double battCap, int engPower)
+    TrainElectric(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
+                  int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double battCap, double engPower)
         :
-        Train(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages),
+        Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         ElectricDrive(battCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Train::toString() + ElectricDrive::toString();
-    }
+    }*/
 };
 
 #endif // TRAINELECTRIC_H

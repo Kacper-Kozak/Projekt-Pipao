@@ -22,14 +22,24 @@ public:
     //Vehicle
     QString GetBrand() const;
     QString GetModel() const;
-    QString GetYear() const;
+    int GetYear() const;
     QString GetRegistrationNumber() const;
+    int GetNumberOfDoors() const;
+    QString GetTypeOfDrive() const;
+
+    //For all vehicles but not in vehicle class
+    double GetEnginePower() const;
+
+    //Combustion vehicles
+    double GetTankCapacity() const;
+
+    //Electric vehicles
+    double GetBatteryCapacity() const;
 
     //Car
-    QString GetNumberOfDoors() const;
 
     //Truck
-    QString GetCargoCapacity() const;
+    double GetCargoCapacity() const;
 
     //Public transport vehicles
     QString GetSeatingPlaces() const;
@@ -41,21 +51,13 @@ public:
     //Bus
     QString GetIsLowFloor() const;
 
-    //Trolleybus
-    QString GetIsLowFloorT() const;
-    double GetBusElectricBattCap() const;
-    int GetBusElectricEnginePwr() const;
-    //QString GetPowerSupply() const; //depreceated
-
     //Tram
-    QString GetGauge() const;
+    int GetGauge() const;
     QString GetIsLowFloorTr() const;
-    QString GetPowerSupplyTr() const;
-    double GetTramBattCap() const;
-    int GetTramEnginePwr() const;
 
-
-
+    //Train
+    int GetGaugeTrain() const;
+    int GetNumberOfCarriages() const;
 
 private slots:
     void on_rbnIsModernizedTrue_toggled(bool checked);

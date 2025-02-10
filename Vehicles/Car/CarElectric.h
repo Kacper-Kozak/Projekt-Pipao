@@ -9,14 +9,14 @@ class CarElectric: public Car, public ElectricDrive
 private:
 
 public:
-    CarElectric(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double battCap, int engPower)
+    CarElectric(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, double battCap, double engPower)
         :
-        Car(regNum, brand, model, year, numberOfDoors),
+        Car(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         ElectricDrive(battCap,engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Car::toString() + ElectricDrive::toString();
-    }
+    }*/
 };
 
 #endif // CARELECTRIC_H

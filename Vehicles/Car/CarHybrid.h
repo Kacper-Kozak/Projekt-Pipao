@@ -10,15 +10,15 @@ class CarHybrid: public Car, public ElectricDrive, public CombustionDrive
 private:
 
 public:
-    CarHybrid(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, double battCap, double tankCap, int engPower)
+    CarHybrid(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, double battCap, double tankCap, double engPower)
         :
-        Car(regNum, brand, model, year, numberOfDoors),
+        Car(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         ElectricDrive(battCap, engPower),
         CombustionDrive(tankCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Car::toString() + ElectricDrive::toString() + CombustionDrive::toString();
-    }
+    }*/
 };
 
 #endif // CARHYBRID_H

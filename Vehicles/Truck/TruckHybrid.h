@@ -10,15 +10,15 @@ class TruckHybrid: public Truck, public ElectricDrive, public CombustionDrive
 private:
 
 public:
-    TruckHybrid(const QString& regNum, const QString& brand, const QString& model, int year, int cargoCapacity, double battCap, double tankCap, int engPower)
+    TruckHybrid(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, double cargoCapacity, double battCap, double tankCap, double engPower)
         :
-        Truck(regNum, brand, model, year, cargoCapacity),
+        Truck(regNum, brand, model, year, numberOfDoors, typeOfDrive, cargoCapacity),
         ElectricDrive(battCap, engPower),
         CombustionDrive(tankCap, engPower) {}
 
-    QString toString() const override {
+    /*QString toString() const override {
         return Truck::toString() + ElectricDrive::toString() + CombustionDrive::toString();
-    }
+    }*/
 };
 
 #endif // TRUCKHYBRID_H

@@ -5,22 +5,26 @@
 
 class Train: public PublicTransportVehicle
 {
-private:
+protected:
+    int gauge;
     int numberOfCarriages;
-
 public:
-    Train(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces, int standingPlaces,
-          int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages)
+    Train(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
+          int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge)
         :
-        PublicTransportVehicle(regNum, brand, model, year, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),
-        numberOfCarriages(numberOfCarriages) {}
+        PublicTransportVehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),
+        gauge(gauge),
+        numberOfCarriages(numberOfCarriages){}
 
-    int getNumberOfCarriages(){return numberOfCarriages;}
-    void setIsLowFloor(int c){numberOfCarriages = c;}
+    int getNumberOfCarriages() { return numberOfCarriages; }
+    void setNumberOfCarriages(int c) { numberOfCarriages = c; }
 
-    QString toString() const override {
+    int getGaugeTrain() { return gauge; }
+    void setGaugeTrain(int g) { gauge = g; }
+
+    /*QString toString() const override {
         return "Train | Number of carriages: " + QString::number(numberOfCarriages) + ", " + Vehicle::toString();
-    }
+    }*/
 };
 
 #endif // TRAIN_H

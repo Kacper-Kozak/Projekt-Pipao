@@ -5,18 +5,17 @@
 
 class PublicTransportVehicle : public Vehicle
 {
-private:
+protected:
     int seatingPlaces;
     int standingPlaces;
     int sideNumber;
     QString isModernized;
     int modernizationYear;
-
 public:
-    PublicTransportVehicle(const QString& regNum, const QString& brand, const QString& model, int year, int seatingPlaces,
+    PublicTransportVehicle(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces,
                            int standingPlaces, int sideNumber, QString isModernized, int modernizationYear)
         :
-        Vehicle(regNum, brand, model, year),
+        Vehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         seatingPlaces(seatingPlaces),
         standingPlaces(standingPlaces),
         sideNumber(sideNumber),

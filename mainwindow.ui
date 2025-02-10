@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>MainWindow</string>
+   <string>Vehicles Registry</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QVBoxLayout" name="verticalLayout">
@@ -37,7 +37,7 @@
            <bool>false</bool>
           </property>
           <property name="sizeAdjustPolicy">
-           <enum>QAbstractScrollArea::AdjustToContents</enum>
+           <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustToContents</enum>
           </property>
           <property name="sortingEnabled">
            <bool>false</bool>
@@ -74,6 +74,26 @@
           <column>
            <property name="text">
             <string>Number Of Doors</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Type Of Drive</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Tank Capacity</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
          </widget>
@@ -115,7 +135,32 @@
           </column>
           <column>
            <property name="text">
+            <string>Number Of Doors</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Type Of Drive</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
             <string>Cargo Capacity</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Tank Capacity</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
          </widget>
@@ -157,63 +202,12 @@
           </column>
           <column>
            <property name="text">
-            <string>Seating Places</string>
+            <string>Number Of Doors</string>
            </property>
           </column>
           <column>
            <property name="text">
-            <string>Standing Places</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Side Number</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Is Modernized</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Modernization Year</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Is Low Floor</string>
-           </property>
-          </column>
-         </widget>
-        </item>
-       </layout>
-      </widget>
-      <widget class="QWidget" name="Trolleybuses">
-       <attribute name="title">
-        <string>Trolleybuses</string>
-       </attribute>
-       <layout class="QVBoxLayout" name="verticalLayout_5">
-        <item>
-         <widget class="QTableWidget" name="tblTrolleybuses">
-          <column>
-           <property name="text">
-            <string>Brand</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Model</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Year</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Registration Number</string>
+            <string>Type Of Drive</string>
            </property>
           </column>
           <column>
@@ -248,7 +242,17 @@
           </column>
           <column>
            <property name="text">
-            <string>Power Supply</string>
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Tank Capacity</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
          </widget>
@@ -280,6 +284,26 @@
           <column>
            <property name="text">
             <string>Registration Number</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Number Of Doors</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Type Of Drive</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
           <column>
@@ -317,9 +341,95 @@
             <string>Is Low Floor</string>
            </property>
           </column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="Trains">
+       <attribute name="title">
+        <string>Trains</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_5">
+        <item>
+         <widget class="QTableWidget" name="tblTrains">
           <column>
            <property name="text">
-            <string>Power Supply</string>
+            <string>Brand</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Model</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Year</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Registration Number</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Number Of Doors</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Type Of Drive</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Seating Places</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Standing Places</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Side Number</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Is Modernized</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Modernization Year</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Gauge</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Number Of Carriages</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Tank Capacity</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
          </widget>
@@ -354,7 +464,7 @@
      <x>0</x>
      <y>0</y>
      <width>930</width>
-     <height>21</height>
+     <height>22</height>
     </rect>
    </property>
   </widget>
