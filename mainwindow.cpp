@@ -443,7 +443,7 @@ void MainWindow::on_btnAddVehicle_clicked()
                 addvehiclewindow->GetIsModernized(),
                 addvehiclewindow->GetModernizationYear().toInt(),
                 addvehiclewindow->GetNumberOfCarriages(),
-                addvehiclewindow->GetGauge(),
+                addvehiclewindow->GetGaugeTrain(),
                 addvehiclewindow->GetTankCapacity(),
                 addvehiclewindow->GetEnginePower()
             );
@@ -487,7 +487,7 @@ void MainWindow::on_btnAddVehicle_clicked()
                 addvehiclewindow->GetIsModernized(),
                 addvehiclewindow->GetModernizationYear().toInt(),
                 addvehiclewindow->GetNumberOfCarriages(),
-                addvehiclewindow->GetGauge(),
+                addvehiclewindow->GetGaugeTrain(),
                 addvehiclewindow->GetBatteryCapacity(),
                 addvehiclewindow->GetEnginePower()
             );
