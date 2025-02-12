@@ -386,7 +386,7 @@ void MainWindow::on_btnAddVehicle_clicked()
             addvehiclewindow->GetModel(),
             addvehiclewindow->GetYear(),
             addvehiclewindow->GetNumberOfDoors(),
-            addvehiclewindow->GetTypeOfDrive(),
+            "Electric",
             addvehiclewindow->GetSeatingPlaces().toInt(),
             addvehiclewindow->GetStandingPlaces().toInt(),
             addvehiclewindow->GetSideNumber().toInt(),
@@ -424,12 +424,11 @@ void MainWindow::on_btnAddVehicle_clicked()
 
     if(result && mainIndex == 2 && publicTransportIndex == 2)
     {
-
-        int rows = ui->tblTrains->rowCount();
-        ui->tblTrains->setRowCount(rows + 1);
-
         if(addvehiclewindow->GetTypeOfDrive() == "Combustion")
         {
+            int rows = ui->tblTrains->rowCount();
+            ui->tblTrains->setRowCount(rows + 1);
+
             TrainCombustion trainCombustion = TrainCombustion(
                 addvehiclewindow->GetRegistrationNumber(),
                 addvehiclewindow->GetBrand(),
@@ -474,6 +473,9 @@ void MainWindow::on_btnAddVehicle_clicked()
 
         if(addvehiclewindow->GetTypeOfDrive() == "Electric")
         {
+            int rows = ui->tblTrains->rowCount();
+            ui->tblTrains->setRowCount(rows + 1);
+
             TrainElectric trainElectric = TrainElectric(
                 addvehiclewindow->GetRegistrationNumber(),
                 addvehiclewindow->GetBrand(),
