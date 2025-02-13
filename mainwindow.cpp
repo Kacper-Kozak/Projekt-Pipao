@@ -663,10 +663,10 @@ void MainWindow::on_btnLoadFromFile_clicked()
             ui->tblBuses->setItem(row, 5, new QTableWidgetItem(drive));
             ui->tblBuses->setItem(row, 6, new QTableWidgetItem(QString::number(bus["seatingPlaces"].toInt())));
             ui->tblBuses->setItem(row, 7, new QTableWidgetItem(QString::number(bus["standingPlaces"].toInt())));
-            ui->tblBuses->setItem(row, 8, new QTableWidgetItem(QString::number(bus["sideNumber"].toString())));
-            ui->tblBuses->setItem(row, 9, new QTableWidgetItem(QString::number(bus["isModernized"].toString())));
+            ui->tblBuses->setItem(row, 8, new QTableWidgetItem(bus["sideNumber"].toString()));
+            ui->tblBuses->setItem(row, 9, new QTableWidgetItem(bus["isModernized"].toString()));
             ui->tblBuses->setItem(row, 10, new QTableWidgetItem(QString::number(bus["modernizationYear"].toInt())));
-            ui->tblBuses->setItem(row, 11, new QTableWidgetItem(QString::number(bus["isLowFloor"].toString())));
+            ui->tblBuses->setItem(row, 11, new QTableWidgetItem(bus["isLowFloor"].toString()));
             ui->tblBuses->setItem(row, 12, new QTableWidgetItem(QString::number(bus["enginePower"].toDouble())));
 
             if(drive == "Combustion" || drive == "Hybrid")
@@ -697,13 +697,50 @@ void MainWindow::on_btnLoadFromFile_clicked()
             ui->tblTrams->setItem(row, 5, new QTableWidgetItem(tram["typeOfDrive"].toString()));
             ui->tblTrams->setItem(row, 6, new QTableWidgetItem(QString::number(tram["seatingPlaces"].toInt())));
             ui->tblTrams->setItem(row, 7, new QTableWidgetItem(QString::number(tram["standingPlaces"].toInt())));
-            ui->tblTrams->setItem(row, 8, new QTableWidgetItem(QString::number(tram["sideNumber"].toString())));
-            ui->tblTrams->setItem(row, 9, new QTableWidgetItem(QString::number(tram["isModernized"].toString())));
+            ui->tblTrams->setItem(row, 8, new QTableWidgetItem(tram["sideNumber"].toString()));
+            ui->tblTrams->setItem(row, 9, new QTableWidgetItem(tram["isModernized"].toString()));
             ui->tblTrams->setItem(row, 10, new QTableWidgetItem(QString::number(tram["modernizationYear"].toInt())));
             ui->tblTrams->setItem(row, 11, new QTableWidgetItem(QString::number(tram["gauge"].toInt())));
-            ui->tblTrams->setItem(row, 12, new QTableWidgetItem(QString::number(tram["isLowFloor"].toString())));
+            ui->tblTrams->setItem(row, 12, new QTableWidgetItem(tram["isLowFloor"].toString()));
             ui->tblTrams->setItem(row, 13, new QTableWidgetItem(QString::number(tram["enginePower"].toDouble())));
             ui->tblTrams->setItem(row, 14, new QTableWidgetItem(QString::number(tram["batteryCapacity"].toDouble())));
+        }
+
+        trainsArray = root["trains"].toArray();
+        ui->tblTrains->setRowCount(0);
+
+        for(const QJsonValue &val : trainsArray)
+        {
+            QJsonObject train = val.toObject();
+            int row = ui->tblTrains->rowCount();
+
+            ui->tblTrains->insertRow(row);
+            ui->tblTrains->setItem(row, 0, new QTableWidgetItem(train["brand"].toString()));
+            ui->tblTrains->setItem(row, 1, new QTableWidgetItem(train["model"].toString()));
+            ui->tblTrains->setItem(row, 2, new QTableWidgetItem(QString::number(train["year"].toInt())));
+            ui->tblTrains->setItem(row, 3, new QTableWidgetItem(train["registrationNumber"].toString()));
+            ui->tblTrains->setItem(row, 4, new QTableWidgetItem(QString::number(train["numberOfDoors"].toInt())));
+
+            QString drive = train["typeOfDrive"].toString();
+            ui->tblTrains->setItem(row, 5, new QTableWidgetItem(drive));
+            ui->tblTrains->setItem(row, 6, new QTableWidgetItem(QString::number(train["seatingPlaces"].toInt())));
+            ui->tblTrains->setItem(row, 7, new QTableWidgetItem(QString::number(train["standingPlaces"].toInt())));
+            ui->tblTrains->setItem(row, 8, new QTableWidgetItem(train["sideNumber"].toString()));
+            ui->tblTrains->setItem(row, 9, new QTableWidgetItem(train["isModernized"].toString()));
+            ui->tblTrains->setItem(row, 10, new QTableWidgetItem(QString::number(train["modernizationYear"].toInt())));
+            ui->tblTrains->setItem(row, 11, new QTableWidgetItem(QString::number(train["gauge"].toInt())));
+            ui->tblTrains->setItem(row, 12, new QTableWidgetItem(QString::number(train["numberOfCarriages"].toInt())));
+            ui->tblTrains->setItem(row, 13, new QTableWidgetItem(QString::number(train["enginePower"].toDouble())));
+
+            if(drive == "Combustion")
+            {
+                ui->tblTrains->setItem(row, 14, new QTableWidgetItem(QString::number(train["tankCapacity"].toDouble())));
+            }
+
+            if(drive == "Electric")
+            {
+                ui->tblTrains->setItem(row, 15, new QTableWidgetItem(QString::number(train["batteryCapacity"].toDouble())));
+            }
         }
     }
     catch(std::exception e)
@@ -840,6 +877,40 @@ void MainWindow::on_btnSaveToFIle_clicked()
             tramsArray.append(tram);
         }
         root["trams"] = tramsArray;
+
+        for (int i = 0; i < ui->tblTrains->rowCount(); ++i)
+        {
+            QJsonObject train;
+            train["brand"] = ui->tblTrains->item(i, 0)->text();
+            train["model"] = ui->tblTrains->item(i, 1)->text();
+            train["year"] = ui->tblTrains->item(i, 2)->text().toInt();
+            train["registrationNumber"] = ui->tblTrains->item(i, 3)->text();
+            train["numberOfDoors"] = ui->tblTrains->item(i, 4)->text().toInt();
+
+            QString drive = ui->tblTrains->item(i, 5)->text();
+            train["typeOfDrive"] = drive;
+            train["seatingPlaces"] = ui->tblTrains->item(i, 6)->text().toInt();
+            train["standingPlaces"] = ui->tblTrains->item(i, 7)->text().toInt();
+            train["sideNumber"] = ui->tblTrains->item(i, 8)->text();
+            train["isModernized"] = ui->tblTrains->item(i, 9)->text();
+            train["modernizationYear"] = ui->tblTrains->item(i, 10)->text().toInt();
+            train["gauge"] = ui->tblTrains->item(i, 11)->text().toInt();
+            train["numberOfCarriages"] = ui->tblTrains->item(i, 12)->text().toInt();
+            train["enginePower"] = ui->tblTrains->item(i, 13)->text().toDouble();
+
+            if(drive == "Combustion")
+            {
+                train["tankCapacity"] = ui->tblTrains->item(i, 14)->text().toDouble();
+            }
+
+            if(drive == "Electric")
+            {
+                train["batteryCapacity"] = ui->tblTrains->item(i, 15)->text().toDouble();
+            }
+
+            trainsArray.append(train);
+        }
+        root["trains"] = trainsArray;
 
         QFile file(filename);
         if(file.open(QIODevice::WriteOnly))
