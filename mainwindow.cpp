@@ -14,6 +14,13 @@
 #include "addvehicle.h"
 #include "ui_mainwindow.h"
 
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QFile>
+#include <QFileDialog>
+#include <QMessageBox>
+
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
@@ -551,4 +558,190 @@ void MainWindow::on_btnRemoveVehicle_clicked()
         ui->tblTrains->removeRow(row);
     }
 }
+
+void MainWindow::on_btnLoadFromFile_clicked()
+{
+    try
+    {
+        QString filename = QFileDialog::getOpenFileName(this, "Load File", "", "JSON Files (*.json);;All Files (*)");
+        if (filename.isEmpty())
+        {
+            return;
+        }
+
+        QFile file(filename);
+        if(!file.open(QIODevice::ReadOnly))
+        {
+            return;
+        }
+
+        QByteArray data = file.readAll();
+        file.close();
+
+        QJsonDocument doc = QJsonDocument::fromJson(data);
+        QJsonObject root = doc.object();
+
+        QJsonArray carsArray = root["cars"].toArray();
+        ui->tblCars->setRowCount(0);
+
+        for(const QJsonValue &val : carsArray)
+        {
+            QJsonObject car = val.toObject();
+            int row = ui->tblCars->rowCount();
+
+            ui->tblCars->insertRow(row);
+            ui->tblCars->setItem(row, 0, new QTableWidgetItem(car["brand"].toString()));
+            ui->tblCars->setItem(row, 1, new QTableWidgetItem(car["model"].toString()));
+            ui->tblCars->setItem(row, 2, new QTableWidgetItem(QString::number(car["year"].toInt())));
+            ui->tblCars->setItem(row, 3, new QTableWidgetItem(car["registrationNumber"].toString()));
+            ui->tblCars->setItem(row, 4, new QTableWidgetItem(QString::number(car["numberOfDoors"].toInt())));
+
+            QString drive = car["typeOfDrive"].toString();
+            ui->tblCars->setItem(row, 5, new QTableWidgetItem(drive));
+            ui->tblCars->setItem(row, 6, new QTableWidgetItem(QString::number(car["enginePower"].toDouble())));
+
+            if(drive == "Combustion" || drive == "Hybrid")
+            {
+                ui->tblCars->setItem(row, 7, new QTableWidgetItem(QString::number(car["tankCapacity"].toDouble())));
+            }
+
+            if(drive == "Electric" || drive == "Hybrid")
+            {
+                ui->tblCars->setItem(row, 8, new QTableWidgetItem(QString::number(car["batteryCapacity"].toDouble())));
+            }
+        }
+    }
+    catch(std::exception e)
+    {
+        QString what = e.what();
+        QMessageBox::warning(this, "Błąd!", "Wyrzucono następujący wyjątek: " + what);
+    }
+    catch(...)
+    {
+        QMessageBox::warning(this, "Błąd!", "Wyrzucono nieznany wyjątek");
+    }
+}
+
+void MainWindow::on_btnSaveToFIle_clicked()
+{
+    try
+    {
+        QString filename = QFileDialog::getSaveFileName(this, "Save File", "", "JSON Files (*.json);;All Files (*)");
+        if (filename.isEmpty())
+        {
+            return;
+        }
+
+        QJsonObject root;
+        QJsonArray carsArray, trucksArray, busesArray, tramsArray, trainsArray;
+
+        for(int i = 0; i < ui->tblCars->rowCount(); ++i)
+        {
+            QJsonObject car;
+            car["brand"] = ui->tblCars->item(i, 0)->text();
+            car["model"] = ui->tblCars->item(i, 1)->text();
+            car["year"] = ui->tblCars->item(i, 2)->text().toInt();
+            car["registrationNumber"] = ui->tblCars->item(i, 3)->text();
+            car["numberOfDoors"] = ui->tblCars->item(i, 4)->text().toInt();
+
+            QString drive = ui->tblCars->item(i, 5)->text();
+            car["typeOfDrive"] = drive;
+            car["enginePower"] = ui->tblCars->item(i, 6)->text().toDouble();
+
+            if(drive == "Combustion" || drive == "Hybrid")
+            {
+                car["tankCapacity"] = ui->tblCars->item(i, 7)->text().toDouble();
+            }
+
+            if(drive == "Electric" || drive == "Hybrid")
+            {
+                car["batteryCapacity"] = ui->tblCars->item(i, 8)->text().toDouble();
+            }
+
+            carsArray.append(car)   ;
+        }
+        root["cars"] = carsArray;
+
+        // for(int i = 0; i < ui->tblTrucks->rowCount(); ++i)
+        // {
+        //     QJsonObject truck;
+        //     truck["brand"] = ui->tblTrucks->item(i,0)->text();
+        //     truck["model"] = ui->tblTrucks->item(i,1)->text();
+        //     truck["year"] = ui->tblTrucks->item(i,2)->text().toInt();
+        //     truck["registrationNumber"] = ui->tblTrucks->item(i,3)->text();
+        //     truck["numberOfDoors"] = ui->tblTrucks->item(i,4)->text().toInt();
+        //     truck["typeOfDrive"] = ui->tblTrucks->item(i,5)->text();
+        //     truck["enginePower"] = ui->tblTrucks->item(i,6)->text().toInt();
+        //     truck["cargoCapacity"] = ui->tblTrucks->item(i, 7)->text().toInt();
+        //     truck["tankCapacity"] = ui->tblTrucks->item(i,8)->text().toInt();
+        //     truck["batteryCapacity"] = ui->tblTrucks->item(i,9)->text().toInt();
+        //     trucksArray.append(truck)   ;
+        // }
+        // root["trucks"] = trucksArray;
+
+        // for (int i = 0; i < ui->tblBuses->rowCount(); ++i)
+        // {
+        //     QJsonObject bus;
+        //     bus["brand"] = ui->tblBuses->item(i, 0)->text();
+        //     bus["model"] = ui->tblBuses->item(i, 1)->text();
+        //     bus["year"] = ui->tblBuses->item(i, 2)->text().toInt();
+        //     bus["registrationNumber"] = ui->tblBuses->item(i, 3)->text();
+        //     bus["numberOfDoors"] = ui->tblBuses->item(i, 4)->text().toInt();
+        //     bus["typeOfDrive"] = ui->tblBuses->item(i, 5)->text();
+        //     bus["enginePower"] = ui->tblBuses->item(i, 6)->text().toInt();
+        //     bus["cargoCapacity"] = ui->tblBuses->item(i, 7)->text().toInt();
+        //     bus["tankCapacity"] = ui->tblBuses->item(i, 8)->text().toInt();
+        //     bus["batteryCapacity"] = ui->tblBuses->item(i, 9)->text().toInt();
+        //     busesArray.append(bus);
+        // }
+        // root["buses"] = busesArray;
+
+        QFile file(filename);
+        if(file.open(QIODevice::WriteOnly))
+        {
+            file.write(QJsonDocument(root).toJson());
+            file.close();
+        }
+    }
+    catch(std::exception e)
+    {
+        QString what = e.what();
+        QMessageBox::warning(this, "Błąd!", "Wyrzucono następujący wyjątek: " + what);
+    }
+    catch(...)
+    {
+        QMessageBox::warning(this, "Błąd!", "Wyrzucono nieznany wyjątek");
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

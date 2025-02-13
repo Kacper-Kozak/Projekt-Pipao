@@ -20,6 +20,10 @@ private slots:
 
     void on_btnRemoveVehicle_clicked();
 
+    void on_btnLoadFromFile_clicked();
+
+    void on_btnSaveToFIle_clicked();
+
 private:
     Ui::MainWindow *ui;
 };

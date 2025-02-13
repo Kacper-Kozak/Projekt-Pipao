@@ -47,8 +47,8 @@ public:
     QVBoxLayout *verticalLayout_5;
     QTableWidget *tblTrains;
     QHBoxLayout *horizontalLayout;
-    QPushButton *pushButton_2;
-    QPushButton *pushButton;
+    QPushButton *btnLoadFromFile;
+    QPushButton *btnSaveToFIle;
     QSpacerItem *horizontalSpacer;
     QPushButton *btnAddVehicle;
     QPushButton *btnRemoveVehicle;
@@ -285,15 +285,15 @@ public:
 
         horizontalLayout = new QHBoxLayout();
         horizontalLayout->setObjectName(QString::fromUtf8("horizontalLayout"));
-        pushButton_2 = new QPushButton(centralwidget);
-        pushButton_2->setObjectName(QString::fromUtf8("pushButton_2"));
+        btnLoadFromFile = new QPushButton(centralwidget);
+        btnLoadFromFile->setObjectName(QString::fromUtf8("btnLoadFromFile"));
 
-        horizontalLayout->addWidget(pushButton_2);
+        horizontalLayout->addWidget(btnLoadFromFile);
 
-        pushButton = new QPushButton(centralwidget);
-        pushButton->setObjectName(QString::fromUtf8("pushButton"));
+        btnSaveToFIle = new QPushButton(centralwidget);
+        btnSaveToFIle->setObjectName(QString::fromUtf8("btnSaveToFIle"));
 
-        horizontalLayout->addWidget(pushButton);
+        horizontalLayout->addWidget(btnSaveToFIle);
 
         horizontalSpacer = new QSpacerItem(40, 20, QSizePolicy::Minimum, QSizePolicy::Minimum);
 
@@ -467,8 +467,8 @@ public:
         QTableWidgetItem *___qtablewidgetitem64 = tblTrains->horizontalHeaderItem(15);
         ___qtablewidgetitem64->setText(QCoreApplication::translate("MainWindow", "Battery Capacity", nullptr));
         tabVehicles->setTabText(tabVehicles->indexOf(Trains), QCoreApplication::translate("MainWindow", "Trains", nullptr));
-        pushButton_2->setText(QCoreApplication::translate("MainWindow", "PushButton", nullptr));
-        pushButton->setText(QCoreApplication::translate("MainWindow", "PushButton", nullptr));
+        btnLoadFromFile->setText(QCoreApplication::translate("MainWindow", "Load from File", nullptr));
+        btnSaveToFIle->setText(QCoreApplication::translate("MainWindow", "Save to File", nullptr));
         btnAddVehicle->setText(QCoreApplication::translate("MainWindow", "Add Vehicle", nullptr));
         btnRemoveVehicle->setText(QCoreApplication::translate("MainWindow", "Remove Vehicle", nullptr));
     } // retranslateUi
