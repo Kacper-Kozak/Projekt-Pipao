@@ -34,7 +34,6 @@ HEADERS += \
     Vehicles/Truck/TruckElectric.h \
     Vehicles/Truck/TruckHybrid.h \
     Vehicles/Vehicle.h \
-    VehicleDatabase.h \
     addvehicle.h \
     mainwindow.h
 

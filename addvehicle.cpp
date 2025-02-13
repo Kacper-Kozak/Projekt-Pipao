@@ -177,3 +177,12 @@ void AddVehicle::on_tabPublicTransportVehicles_currentChanged(int index)
     }
 }
 
+
+void AddVehicle::on_tabVehicles_currentChanged(int index)
+{
+    if(index != 2)
+    {
+        ui->cbxTypeOfDrive->setDisabled(false);
+    }
+}
+

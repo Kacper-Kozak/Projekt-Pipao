@@ -65,6 +65,8 @@ private slots:
 
     void on_tabPublicTransportVehicles_currentChanged(int index);
 
+    void on_tabVehicles_currentChanged(int index);
+
 private:
     Ui::AddVehicle *ui;
 };
