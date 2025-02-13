@@ -63,6 +63,8 @@ private slots:
     void on_rbnIsModernizedTrue_toggled(bool checked);
     void on_rbnIsModernizedFalse_toggled(bool checked);
 
+    void on_tabPublicTransportVehicles_currentChanged(int index);
+
 private:
     Ui::AddVehicle *ui;
 };

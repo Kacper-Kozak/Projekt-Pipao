@@ -10,7 +10,7 @@ protected:
     int numberOfCarriages;
 public:
     Train(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
-          int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge)
+          QString sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge)
         :
         PublicTransportVehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),
         gauge(gauge),

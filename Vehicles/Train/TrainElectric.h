@@ -10,7 +10,7 @@ protected:
 
 public:
     TrainElectric(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
-                  int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double battCap, double engPower)
+                  QString sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double battCap, double engPower)
         :
         Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         ElectricDrive(battCap, engPower) {}

@@ -10,7 +10,7 @@ protected:
 
 public:
     TrainCombustion(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
-                    int sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double tankCap, double engPower)
+                    QString sideNumber, QString isModernized, int modernizationYear, int numberOfCarriages, int gauge, double tankCap, double engPower)
         :
         Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         CombustionDrive(tankCap, engPower) {}

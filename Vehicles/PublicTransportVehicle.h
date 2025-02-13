@@ -8,12 +8,12 @@ class PublicTransportVehicle : public Vehicle
 protected:
     int seatingPlaces;
     int standingPlaces;
-    int sideNumber;
+    QString sideNumber;
     QString isModernized;
     int modernizationYear;
 public:
     PublicTransportVehicle(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces,
-                           int standingPlaces, int sideNumber, QString isModernized, int modernizationYear)
+                           int standingPlaces, QString sideNumber, QString isModernized, int modernizationYear)
         :
         Vehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         seatingPlaces(seatingPlaces),
@@ -28,8 +28,8 @@ public:
     int getStandingPlaces(){return standingPlaces;}
     void setStandingPlaces(int st){standingPlaces = st;}
 
-    int getSideNumber(){return sideNumber;}
-    void setSideNumber(int sn){sideNumber = sn;}
+    QString getSideNumber(){return sideNumber;}
+    void setSideNumber(QString sn){sideNumber = sn;}
 
     QString getIsModernized(){return isModernized;}
     void setIsModernized(QString im){isModernized = im;}

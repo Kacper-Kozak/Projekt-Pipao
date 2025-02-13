@@ -10,7 +10,7 @@ private:
 
 public:
     Bus(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
-        int sideNumber, QString isModernized, int modernizationYear, QString isLowFloor)
+        QString sideNumber, QString isModernized, int modernizationYear, QString isLowFloor)
         :
         PublicTransportVehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),
         isLowFloor(isLowFloor) {}

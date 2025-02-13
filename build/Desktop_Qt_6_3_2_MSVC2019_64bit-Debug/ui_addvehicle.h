@@ -300,7 +300,7 @@ public:
         QObject::connect(btnOKCancel, &QDialogButtonBox::rejected, AddVehicle, qOverload<>(&QDialog::reject));
 
         tabVehicles->setCurrentIndex(0);
-        tabPublicTransportVehicles->setCurrentIndex(2);
+        tabPublicTransportVehicles->setCurrentIndex(0);
 
 
         QMetaObject::connectSlotsByName(AddVehicle);

@@ -10,7 +10,7 @@ protected:
     int gauge;
     QString isLowFloor;
 public:
-    Tram(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces, int sideNumber,
+    Tram(QString regNum, QString brand, QString model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces, QString sideNumber,
          QString isModernized, int modernizationYear, double battCap, double engPower, int gauge, QString isLowFloor)
         :
         PublicTransportVehicle(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear),

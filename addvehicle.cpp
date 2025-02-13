@@ -132,6 +132,21 @@ QString AddVehicle::GetIsLowFloorTr() const
     }
 }
 
+int AddVehicle::GetGaugeTrain() const
+{
+    return ui->sbxGaugeTrain->value();
+}
+
+int AddVehicle::GetNumberOfCarriages() const
+{
+    return ui->sbxNumberOfCarriages->value();
+}
+
+AddVehicle::~AddVehicle()
+{
+    delete ui;
+}
+
 void AddVehicle::on_rbnIsModernizedTrue_toggled(bool checked)
 {
     if(checked)
@@ -149,17 +164,16 @@ void AddVehicle::on_rbnIsModernizedFalse_toggled(bool checked)
     }
 }
 
-int AddVehicle::GetGaugeTrain() const
+void AddVehicle::on_tabPublicTransportVehicles_currentChanged(int index)
 {
-    return ui->sbxGaugeTrain->value();
+    if(index == 1)
+    {
+        ui->cbxTypeOfDrive->setCurrentIndex(2);
+        ui->cbxTypeOfDrive->setDisabled(true);
+    }
+    else
+    {
+        ui->cbxTypeOfDrive->setDisabled(false);
+    }
 }
 
-int AddVehicle::GetNumberOfCarriages() const
-{
-    return ui->sbxNumberOfCarriages->value();
-}
-
-AddVehicle::~AddVehicle()
-{
-    delete ui;
-}

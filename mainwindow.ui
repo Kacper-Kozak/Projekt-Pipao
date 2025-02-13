@@ -24,7 +24,7 @@
        </sizepolicy>
       </property>
       <property name="currentIndex">
-       <number>0</number>
+       <number>4</number>
       </property>
       <widget class="QWidget" name="Cars">
        <attribute name="title">
@@ -154,12 +154,12 @@
           </column>
           <column>
            <property name="text">
-            <string>Engine Power</string>
+            <string>Cargo Capacity</string>
            </property>
           </column>
           <column>
            <property name="text">
-            <string>Cargo Capacity</string>
+            <string>Engine Power</string>
            </property>
           </column>
           <column>
@@ -319,16 +319,6 @@
           </column>
           <column>
            <property name="text">
-            <string>Engine Power</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
-            <string>Battery Capacity</string>
-           </property>
-          </column>
-          <column>
-           <property name="text">
             <string>Seating Places</string>
            </property>
           </column>
@@ -360,6 +350,16 @@
           <column>
            <property name="text">
             <string>Is Low Floor</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Engine Power</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Battery Capacity</string>
            </property>
           </column>
          </widget>

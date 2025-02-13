@@ -323,7 +323,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        tabVehicles->setCurrentIndex(0);
+        tabVehicles->setCurrentIndex(4);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -364,9 +364,9 @@ public:
         QTableWidgetItem *___qtablewidgetitem14 = tblTrucks->horizontalHeaderItem(5);
         ___qtablewidgetitem14->setText(QCoreApplication::translate("MainWindow", "Type Of Drive", nullptr));
         QTableWidgetItem *___qtablewidgetitem15 = tblTrucks->horizontalHeaderItem(6);
-        ___qtablewidgetitem15->setText(QCoreApplication::translate("MainWindow", "Engine Power", nullptr));
+        ___qtablewidgetitem15->setText(QCoreApplication::translate("MainWindow", "Cargo Capacity", nullptr));
         QTableWidgetItem *___qtablewidgetitem16 = tblTrucks->horizontalHeaderItem(7);
-        ___qtablewidgetitem16->setText(QCoreApplication::translate("MainWindow", "Cargo Capacity", nullptr));
+        ___qtablewidgetitem16->setText(QCoreApplication::translate("MainWindow", "Engine Power", nullptr));
         QTableWidgetItem *___qtablewidgetitem17 = tblTrucks->horizontalHeaderItem(8);
         ___qtablewidgetitem17->setText(QCoreApplication::translate("MainWindow", "Tank Capacity", nullptr));
         QTableWidgetItem *___qtablewidgetitem18 = tblTrucks->horizontalHeaderItem(9);
@@ -416,23 +416,23 @@ public:
         QTableWidgetItem *___qtablewidgetitem39 = tblTrams->horizontalHeaderItem(5);
         ___qtablewidgetitem39->setText(QCoreApplication::translate("MainWindow", "Type Of Drive", nullptr));
         QTableWidgetItem *___qtablewidgetitem40 = tblTrams->horizontalHeaderItem(6);
-        ___qtablewidgetitem40->setText(QCoreApplication::translate("MainWindow", "Engine Power", nullptr));
+        ___qtablewidgetitem40->setText(QCoreApplication::translate("MainWindow", "Seating Places", nullptr));
         QTableWidgetItem *___qtablewidgetitem41 = tblTrams->horizontalHeaderItem(7);
-        ___qtablewidgetitem41->setText(QCoreApplication::translate("MainWindow", "Battery Capacity", nullptr));
+        ___qtablewidgetitem41->setText(QCoreApplication::translate("MainWindow", "Standing Places", nullptr));
         QTableWidgetItem *___qtablewidgetitem42 = tblTrams->horizontalHeaderItem(8);
-        ___qtablewidgetitem42->setText(QCoreApplication::translate("MainWindow", "Seating Places", nullptr));
+        ___qtablewidgetitem42->setText(QCoreApplication::translate("MainWindow", "Side Number", nullptr));
         QTableWidgetItem *___qtablewidgetitem43 = tblTrams->horizontalHeaderItem(9);
-        ___qtablewidgetitem43->setText(QCoreApplication::translate("MainWindow", "Standing Places", nullptr));
+        ___qtablewidgetitem43->setText(QCoreApplication::translate("MainWindow", "Is Modernized", nullptr));
         QTableWidgetItem *___qtablewidgetitem44 = tblTrams->horizontalHeaderItem(10);
-        ___qtablewidgetitem44->setText(QCoreApplication::translate("MainWindow", "Side Number", nullptr));
+        ___qtablewidgetitem44->setText(QCoreApplication::translate("MainWindow", "Modernization Year", nullptr));
         QTableWidgetItem *___qtablewidgetitem45 = tblTrams->horizontalHeaderItem(11);
-        ___qtablewidgetitem45->setText(QCoreApplication::translate("MainWindow", "Is Modernized", nullptr));
+        ___qtablewidgetitem45->setText(QCoreApplication::translate("MainWindow", "Gauge", nullptr));
         QTableWidgetItem *___qtablewidgetitem46 = tblTrams->horizontalHeaderItem(12);
-        ___qtablewidgetitem46->setText(QCoreApplication::translate("MainWindow", "Modernization Year", nullptr));
+        ___qtablewidgetitem46->setText(QCoreApplication::translate("MainWindow", "Is Low Floor", nullptr));
         QTableWidgetItem *___qtablewidgetitem47 = tblTrams->horizontalHeaderItem(13);
-        ___qtablewidgetitem47->setText(QCoreApplication::translate("MainWindow", "Gauge", nullptr));
+        ___qtablewidgetitem47->setText(QCoreApplication::translate("MainWindow", "Engine Power", nullptr));
         QTableWidgetItem *___qtablewidgetitem48 = tblTrams->horizontalHeaderItem(14);
-        ___qtablewidgetitem48->setText(QCoreApplication::translate("MainWindow", "Is Low Floor", nullptr));
+        ___qtablewidgetitem48->setText(QCoreApplication::translate("MainWindow", "Battery Capacity", nullptr));
         tabVehicles->setTabText(tabVehicles->indexOf(Trams), QCoreApplication::translate("MainWindow", "Trams", nullptr));
         QTableWidgetItem *___qtablewidgetitem49 = tblTrains->horizontalHeaderItem(0);
         ___qtablewidgetitem49->setText(QCoreApplication::translate("MainWindow", "Brand", nullptr));

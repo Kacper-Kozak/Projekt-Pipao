@@ -10,7 +10,7 @@ private:
 
 public:
     BusElectric(const QString& regNum, const QString& brand, const QString& model, int year, int numberOfDoors, QString typeOfDrive, int seatingPlaces, int standingPlaces,
-                int sideNumber, QString isModernized, int modernizationYear, QString isLowFloor, double battCap, double engPower)
+                QString sideNumber, QString isModernized, int modernizationYear, QString isLowFloor, double battCap, double engPower)
         :
         Bus(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, isLowFloor),
         ElectricDrive(battCap, engPower) {}
