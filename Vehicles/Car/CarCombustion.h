@@ -13,10 +13,6 @@ public:
         :
         Car(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         CombustionDrive(tankCap, engPower) {}
-
-    /*QString toString() const override {
-        return Car::toString() + CombustionDrive::toString();
-    }*/
 };
 
 #endif // CARCOMBUSTION_H

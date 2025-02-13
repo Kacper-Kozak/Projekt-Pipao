@@ -13,10 +13,6 @@ public:
         :
         Car(regNum, brand, model, year, numberOfDoors, typeOfDrive),
         ElectricDrive(battCap,engPower) {}
-
-    /*QString toString() const override {
-        return Car::toString() + ElectricDrive::toString();
-    }*/
 };
 
 #endif // CARELECTRIC_H

@@ -35,14 +35,6 @@ public:
 
     QString getTypeOfDrive() const { return typeOfDrive; }
     void setTypeOfDrive(const QString& top) { typeOfDrive = top; }
-
-    /*virtual QString toString() const {
-        return QString("Registration: %1, Brand: %2, Model: %3, Year: %4")
-            .arg(registrationNumber)
-            .arg(brand)
-            .arg(model)
-            .arg(year);
-    }*/
 };
 
 #endif // VEHICLE_H

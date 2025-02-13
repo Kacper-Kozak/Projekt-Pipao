@@ -14,10 +14,6 @@ public:
         :
         Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         CombustionDrive(tankCap, engPower) {}
-
-    /*QString toString() const override {
-        return Train::toString() + CombustionDrive::toString();
-    }*/
 };
 
 #endif // TRAINCOMBUSTION_H

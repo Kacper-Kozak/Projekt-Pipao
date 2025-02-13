@@ -13,10 +13,6 @@ public:
         :
         Truck(regNum, brand, model, year, numberOfDoors, typeOfDrive, cargoCapacity),
         CombustionDrive(tankCap, engPower) {}
-
-    /*QString toString() const override {
-        return Truck::toString() + CombustionDrive::toString();
-    }*/
 };
 
 #endif // TRUCKCOMBUSTION_H

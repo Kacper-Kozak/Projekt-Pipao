@@ -15,10 +15,6 @@ public:
         Truck(regNum, brand, model, year, numberOfDoors, typeOfDrive, cargoCapacity),
         ElectricDrive(battCap, engPower),
         CombustionDrive(tankCap, engPower) {}
-
-    /*QString toString() const override {
-        return Truck::toString() + ElectricDrive::toString() + CombustionDrive::toString();
-    }*/
 };
 
 #endif // TRUCKHYBRID_H

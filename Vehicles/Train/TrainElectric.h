@@ -14,10 +14,6 @@ public:
         :
         Train(regNum, brand, model, year, numberOfDoors, typeOfDrive, seatingPlaces, standingPlaces, sideNumber, isModernized, modernizationYear, numberOfCarriages, gauge),
         ElectricDrive(battCap, engPower) {}
-
-    /*QString toString() const override {
-        return Train::toString() + ElectricDrive::toString();
-    }*/
 };
 
 #endif // TRAINELECTRIC_H

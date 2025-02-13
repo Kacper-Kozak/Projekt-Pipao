@@ -11,10 +11,6 @@ protected:
 public:
     CombustionDrive(double tankCap, double engPower): tankCapacity(tankCap), enginePower(engPower){}
 
-    /*QString toString() const {
-        return " Drive type: Combustion,  Tank Capacity: " + QString::number(tankCapacity) + ", Engine Power: " + QString::number(enginePower);
-    }*/
-
     double getTankCapacity() { return tankCapacity; }
     double getEnginePower() { return enginePower; }
 };

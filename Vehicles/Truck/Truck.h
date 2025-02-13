@@ -16,10 +16,6 @@ public:
 
     double getCargoCapacity(){return cargoCapacity;}
     void setCargoCapacity(double c){cargoCapacity = c;}
-
-    /*QString toString() const override   {
-        return "Truck| Cargo capacity: " + QString::number(cargoCapacity) + ", " + Vehicle::toString();
-    }*/
 };
 
 #endif // TRUCK_H

@@ -21,10 +21,6 @@ public:
 
     int getGaugeTrain() { return gauge; }
     void setGaugeTrain(int g) { gauge = g; }
-
-    /*QString toString() const override {
-        return "Train | Number of carriages: " + QString::number(numberOfCarriages) + ", " + Vehicle::toString();
-    }*/
 };
 
 #endif // TRAIN_H

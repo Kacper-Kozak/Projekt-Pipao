@@ -23,10 +23,6 @@ public:
 
     QString getIsLowFloor(){return isLowFloor;}
     void setIsLowFloor(QString lf){isLowFloor = lf;}
-
-    /*QString toString() const override {
-        return QString("Tram | Is low floor: %1, Gauge: %2, Power supply: %3").arg(isLowFloor).arg(gauge).arg(powerSupply) + Vehicle::toString() + ElectricDrive::toString();
-    }*/
 };
 
 #endif // TRAM_H
